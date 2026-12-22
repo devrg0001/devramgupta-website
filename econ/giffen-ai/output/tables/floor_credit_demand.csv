@@ -1,0 +1,9 @@
+obligation,cash,capped_cheaper_liquidity,shortfall,fee_per_dollar,gross_principal,principal_vs_fee_015_pct,own_price_elasticity,regime,evidence_status
+100.0,60.0,10.0,40.0,0.0,30.0,-15.000000000000002,0.0,rationed_giffen_region,illustrative_nominal_floor_not_estimated
+100.0,60.0,10.0,40.0,0.1,33.333333333333336,-5.555555555555558,0.11111111111111112,rationed_giffen_region,illustrative_nominal_floor_not_estimated
+100.0,60.0,10.0,40.0,0.15,35.294117647058826,0.0,0.17647058823529413,rationed_giffen_region,illustrative_nominal_floor_not_estimated
+100.0,60.0,10.0,40.0,0.2,37.5,6.25,0.25,rationed_giffen_region,illustrative_nominal_floor_not_estimated
+100.0,60.0,10.0,40.0,0.23,38.96103896103896,10.389610389610372,0.2987012987012987,rationed_giffen_region,illustrative_nominal_floor_not_estimated
+100.0,60.0,10.0,40.0,0.3,42.85714285714286,21.42857142857144,0.4285714285714286,rationed_giffen_region,illustrative_nominal_floor_not_estimated
+100.0,60.0,10.0,40.0,0.4,50.0,41.66666666666665,0.6666666666666667,rationed_giffen_region,illustrative_nominal_floor_not_estimated
+100.0,60.0,10.0,40.0,0.5,60.0,70.0,1.0,rationed_giffen_region,illustrative_nominal_floor_not_estimated

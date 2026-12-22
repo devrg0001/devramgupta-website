@@ -1,0 +1,32 @@
+[
+  {
+    "file": "hk_table21s.csv",
+    "url": "https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/table21s_eng.csv",
+    "retrieved_utc": "2026-10-08T13:36:57.751642+00:00",
+    "http_status": 200,
+    "content_type": "text/csv",
+    "status": "downloaded",
+    "bytes": 132032,
+    "sha256": "5d12a79d1953b40705fcf8987756021f98d4cf0388a5f7300bc8bac4e25e873d"
+  },
+  {
+    "file": "hamilton2025.pdf",
+    "url": "https://accessecon.com/Pubs/EB/2025/Volume45/EB-25-V45-I1-P6.pdf",
+    "retrieved_utc": "2026-10-08T13:36:58.980035+00:00",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "status": "downloaded",
+    "bytes": 136773,
+    "sha256": "24f85465b54f96a79fe2e44de023b6f93aa2ec6675cdbdfe94577b90031ed55e"
+  },
+  {
+    "file": "brough_freedman_phillips_working.pdf",
+    "url": "https://raw.githubusercontent.com/dphill12/Papers-by-David-C-Phillips/main/BroughFreedmanPhillips_Manuscript.pdf",
+    "retrieved_utc": "2026-10-08T13:36:59.734157+00:00",
+    "http_status": 200,
+    "content_type": "application/octet-stream",
+    "status": "downloaded",
+    "bytes": 1583367,
+    "sha256": "9191c59ba482151aac7f95c3b48162646a82c849a94820738d52a002bf92ff7c"
+  }
+]

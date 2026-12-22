@@ -1,0 +1,55 @@
+{
+  "status": "segment_giffen_not_identifiable_from_this_dataset",
+  "source_rows": 2734,
+  "source_columns": [
+    "AVG_DAILY_PAX",
+    "AVG_DAILY_PAX_INDI",
+    "MODE",
+    "RAIL_LINE",
+    "TTD_PTO_CODE",
+    "YR_MTH"
+  ],
+  "date_range": [
+    "201301",
+    "202607"
+  ],
+  "fare_event": "2023-06-18; June mixes untreated and treated days",
+  "comparisons": {
+    "all_franchised_bus": {
+      "may_to_june_pct": 1.5016463946082803,
+      "may_to_july_pct": -1.4572156342138598
+    },
+    "kmb": {
+      "may_to_june_pct": 1.482952491208911,
+      "may_to_july_pct": -1.8701681817140159
+    },
+    "citybus_plus_nwfb": {
+      "may_to_june_pct": 1.562908682578934,
+      "may_to_july_pct": -1.2678532604508796
+    },
+    "green_minibus": {
+      "may_to_june_pct": 1.0026003602635836,
+      "may_to_july_pct": -2.3440459398073488
+    },
+    "red_minibus": {
+      "may_to_june_pct": -0.45040818883023137,
+      "may_to_july_pct": -4.071975390237825
+    },
+    "taxi": {
+      "may_to_june_pct": 1.1235155677499442,
+      "may_to_july_pct": -0.7172095472162576
+    }
+  },
+  "missing_for_test": [
+    "person_id",
+    "baseline_alternative_mode_mixing",
+    "commute_purpose",
+    "income_and_discretionary_resources",
+    "route_level_effective_fare",
+    "attendance",
+    "matched_premium_prices_and_quality",
+    "valid_counterfactual"
+  ],
+  "aggregation_note": "Sum CTB and NWFB before the July 2023 merger; never compare CTB alone across the merger.",
+  "interpretation": "No causal estimate, confidence interval, or subgroup verdict can be obtained from these comparisons."
+}

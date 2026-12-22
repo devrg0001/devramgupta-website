@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech Sector Portfolio · IMG · Dev Ram Gupta</title>
+<meta name="description" content="The $20,000 technology book Dev Ram Gupta manages as vice president of Lehigh's Investment Management Group: five positions, live prices, returns against the Nasdaq-100, and risk measured from Friday's close.">
+<meta name="theme-color" content="#04060c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304060c'/%3E%3Cpath d='M21 8a9 9 0 1 0 0 16 9.5 9.5 0 0 1 0-16z' fill='%235ee6a1'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="site page-portfolio">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="mark" href="index.html">Dev Ram Gupta</a>
+    <nav class="top-nav"><a href="writing.html">Writing</a><a href="ventures.html">Ventures</a><a href="service.html">Service</a></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <a class="pf-back" href="service.html">← Service</a>
+
+    <header class="pf-head">
+      <p class="pf-eyebrow">Investment Management Group · Technology</p>
+      <h1 class="pf-title">Tech Sector<br><em id="pfTitleWord">Portfolio</em></h1>
+      <p class="pf-lede">The technology book I manage as vice president of the Investment Management Group at Lehigh. Twenty thousand dollars across five positions in memory, custom silicon, networking and data infrastructure, opened at the close on Friday 20 November 2026. On 3 December I took a thousand dollars of the NVIDIA gain into Marvell and moved the whole MongoDB stake into Marvell and Micron. Five analysts and me, and I serve as portfolio manager. The thesis runs on a three-month horizon.</p>
+      <ul class="pf-chips">
+        <li><span>Capital</span>$20,000.00</li>
+        <li><span>Inception</span>20 Nov 2026 · close</li>
+        <li><span>Mandate</span>Technology</li>
+        <li><span>Benchmark</span>Nasdaq-100</li>
+        <li><span>Horizon</span>3 months</li>
+        <li><span>Team</span>Pod · PM + 5 analysts</li>
+      </ul>
+    </header>
+
+    <section class="pf-kpis" aria-label="Portfolio summary">
+      <article class="pf-kpi is-hero">
+        <p class="pf-kpi-label">Portfolio value <span class="pf-live" id="liveChip"><i aria-hidden="true"></i><span id="liveText">Loading</span></span></p>
+        <p class="pf-kpi-value" id="kpiValue">…</p>
+        <p class="pf-kpi-sub" id="kpiValueSub">cost $19,967.42 · fully invested</p>
+      </article>
+      <article class="pf-kpi">
+        <p class="pf-kpi-label">Return since Friday</p>
+        <p class="pf-kpi-value is-num" id="kpiPnl">…</p>
+        <p class="pf-kpi-sub" id="kpiPnlPct">against Friday's close</p>
+      </article>
+      <article class="pf-kpi">
+        <p class="pf-kpi-label">Against benchmark</p>
+        <p class="pf-kpi-value is-num" id="kpiVs">…</p>
+        <p class="pf-kpi-sub" id="kpiVsSub">Nasdaq-100</p>
+      </article>
+      <article class="pf-kpi">
+        <p class="pf-kpi-label">Best performer</p>
+        <p class="pf-kpi-value is-num" id="kpiBest">…</p>
+        <p class="pf-kpi-sub" id="kpiBestSub">of five positions</p>
+      </article>
+    </section>
+
+    <section class="pf-card pf-chart-card" aria-labelledby="chartH">
+      <div class="pf-card-head">
+        <div>
+          <h2 class="pf-card-title" id="chartH">Book value</h2>
+          <p class="pf-card-sub" id="chartCaption">Loading prices…</p>
+        </div>
+        <div class="pf-chart-tools">
+          <span class="pf-tools-label">Compare</span>
+          <div class="pf-pills" role="group" aria-label="Benchmark line">
+            <button type="button" class="pf-pill is-on" data-bench="^NDX">NDX</button>
+            <button type="button" class="pf-pill" data-bench="^NDXT">NDXT</button>
+            <button type="button" class="pf-pill" data-bench="^GSPC">SPX</button>
+            <button type="button" class="pf-pill" data-bench="off">Off</button>
+          </div>
+        </div>
+      </div>
+      <div class="pf-readout">
+        <div class="pf-ro-item"><span>Book</span><b id="roBook">…</b></div>
+        <div class="pf-ro-item"><span>Since Friday</span><b id="roCost">…</b></div>
+        <div class="pf-ro-item"><span id="roBenchLabel">vs NDX</span><b id="roBench">…</b></div>
+        <div class="pf-ro-item"><span>Time</span><b id="roTime">latest</b></div>
+      </div>
+      <div class="pf-chart-wrap">
+        <div class="pf-chart" id="chart" role="img" aria-label="Portfolio value since Friday's close, against a benchmark"><p class="pf-empty">Loading chart…</p></div>
+      </div>
+      <p class="pf-chart-note" id="chartNote">Value is shares at the live price. The gold dashed line is the benchmark bought with the same $20,000, and the shaded band between the lines is the lead or lag, green when the book is ahead. Move across the chart, or drag on a phone, to scrub the book back through the session.</p>
+    </section>
+
+    <section class="pf-card pf-index-card" aria-labelledby="idxH">
+      <div class="pf-card-head">
+        <div>
+          <h2 class="pf-card-title" id="idxH">Benchmarks</h2>
+          <p class="pf-card-sub">Indices, measured from the same Friday close</p>
+        </div>
+        <p class="pf-session" id="sessionChip">…</p>
+      </div>
+      <ul class="pf-index-strip" id="indexStrip"></ul>
+    </section>
+
+    <div class="pf-grid-2">
+      <section class="pf-card" aria-labelledby="allocH">
+        <div class="pf-card-head">
+          <div>
+            <h2 class="pf-card-title" id="allocH">Allocation</h2>
+            <p class="pf-card-sub">Share of book value, by position</p>
+          </div>
+        </div>
+        <div class="pf-alloc">
+          <div class="pf-donut" id="donut" aria-hidden="true"></div>
+          <ul class="pf-legend" id="legend"></ul>
+        </div>
+      </section>
+
+      <section class="pf-card" aria-labelledby="riskH">
+        <div class="pf-card-head">
+          <div>
+            <h2 class="pf-card-title" id="riskH">Risk and return</h2>
+            <p class="pf-card-sub">Measured from Friday's close forward</p>
+          </div>
+        </div>
+        <dl class="pf-risk">
+          <div><dt>Total return</dt><dd id="riskTotal">…</dd></div>
+          <div><dt id="riskExcessLabel">Excess vs NDX</dt><dd id="riskExcess">…</dd></div>
+          <div><dt>Max drawdown</dt><dd id="riskDd">…</dd></div>
+          <div><dt>Sortino ratio</dt><dd id="riskSortino">…</dd></div>
+          <div><dt>Annualised return</dt><dd id="riskAnn">…</dd></div>
+          <div><dt>Volatility, annualised</dt><dd id="riskVol">…</dd></div>
+        </dl>
+        <div class="pf-progress" aria-hidden="true"><i id="sessionBar"></i></div>
+        <p class="pf-risk-note" id="riskNote">Ratios report after five closed sessions and recompute on their own from Friday's close. Nothing on this panel is backtested.</p>
+      </section>
+    </div>
+
+    <section class="pf-card" aria-labelledby="posH">
+      <div class="pf-card-head">
+        <div>
+          <h2 class="pf-card-title" id="posH">Positions</h2>
+          <p class="pf-card-sub">Fills on 20 November and 3 December 2026 · <span id="tableAsOf">loading</span></p>
+        </div>
+      </div>
+      <div class="pf-table-scroll">
+        <table class="pf-table">
+          <thead>
+            <tr>
+              <th scope="col">Company</th>
+              <th scope="col" class="is-num">Weight</th>
+              <th scope="col" class="is-num">Size</th>
+              <th scope="col" class="is-num">Shares</th>
+              <th scope="col" class="is-num">Basis</th>
+              <th scope="col" class="is-num">Last</th>
+              <th scope="col" class="is-num">Return</th>
+              <th scope="col" class="is-num">P&amp;L</th>
+              <th scope="col" class="is-num">Since Friday</th>
+            </tr>
+          </thead>
+          <tbody id="posBody"></tbody>
+          <tfoot>
+            <tr>
+              <td>Total</td>
+              <td class="is-num">100%</td>
+              <td class="is-num" id="footSize">…</td>
+              <td class="is-num" id="footShares">…</td>
+              <td class="is-num" id="footCost">…</td>
+              <td class="is-num" id="footValue">…</td>
+              <td class="is-num" id="footPct">…</td>
+              <td class="is-num" id="footPnl">…</td>
+              <td class="is-num"></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="pf-table-note">Sizes are the dollars committed at each fill and basis is the weighted average across lots, carried fractionally. The book opened with $20,000.00 at Friday's close, of which $0.20 was left uninvested, and the 3 December trades recycled their proceeds inside the book, so total cost now reads $19,967.42. On Thursday 3 December we sold $1,000 of the NVIDIA gain into Marvell at $164.01, and sold the whole MongoDB stake, 10.50 shares at $266.31, splitting the $2,797.52 proceeds half into Marvell at $164.01 and half into Micron at $769.32.</p>
+    </section>
+
+    <section class="pf-card" aria-labelledby="contribH">
+      <div class="pf-card-head">
+        <div>
+          <h2 class="pf-card-title" id="contribH">Where the money came from</h2>
+          <p class="pf-card-sub">Unrealised gain or loss since purchase, in dollars</p>
+        </div>
+      </div>
+      <ul class="pf-contrib" id="contrib"></ul>
+    </section>
+
+    <section class="pf-card pf-desk" aria-labelledby="deskH">
+      <div class="pf-card-head pf-desk-head">
+        <div>
+          <h2 class="pf-card-title" id="deskH">Thesis and reports</h2>
+          <p class="pf-card-sub">Three prongs, the calendar that tests them, and the full case for the return</p>
+        </div>
+        <div class="pf-tabs" role="tablist" aria-label="Thesis and reports">
+          <button type="button" class="pf-tab is-on" role="tab" id="tabThesis" aria-selected="true" aria-controls="panelThesis">Thesis</button>
+          <button type="button" class="pf-tab" role="tab" id="tabNote" aria-selected="false" aria-controls="panelNote" tabindex="-1">Why Jensen returns</button>
+        </div>
+      </div>
+
+      <div class="pf-panel" id="panelThesis" role="tabpanel" aria-labelledby="tabThesis">
+        <p class="pf-desk-lede">The book rests on three prongs, and they are stacked rather than parallel. The first is a discount that comes out of the whole sector when Jensen Huang returns. The second is where the scarcity went, which is what the December prints will disclose in hard numbers. The third is the order in which those two arrive, because a re-rating needs a date. We were firm enough on the first to make it the largest position in the book, and specific enough on the second to choose the other five around it.</p>
+
+        <div class="pf-thesis">
+          <article class="pf-insight">
+            <p class="pf-insight-no">Prong 01</p>
+            <h3 class="pf-insight-h">The return, and the contrast that lifts the whole sector</h3>
+            <p>We were not hedging on this. NVIDIA was the largest position in the book when we opened it, 26.7% at cost, and it was oversized for one reason: we were firm enough in the belief that Huang comes back to put the biggest ticket in the book behind it. Conviction without size is just an opinion. We took a thousand dollars of the gain into Marvell on 3 December and kept the rest of the position.</p>
+            <p>The full reasoning sits in the next tab, but the shape of it belongs here. The absence was priced as a sector event even though it happened at one company, because the sector's principal was the thing that had gone missing. Every AI asset carried a small discount as a result. The return does not just restore one stock. It takes that discount off the whole complex, which is why a single overweight can carry a sector view.</p>
+            <p>The contrast principle is what turns that into a boom rather than a relief rally. People judge against a reference point rather than an absolute, and the absence moved the reference point down to the worst case anyone had actually seen. Before it, every ordinary risk in the sector, the valuation, the concentration, the power constraint, the export regime, looked like evidence of fragility. After it, the same list reads as weather. Nothing in the fundamentals has to improve for the multiple to move, because the comparison has changed.</p>
+            <p>There is also a less serious explanation, and we are only half joking about it. GTA 6 is out. A man who has spent thirty years with a silicon roadmap in his head might reasonably want a few weeks where the only thing he is optimising is a getaway car, with no NVIDIA on his mind at all. When he has finished the game, he comes back to the role, and the timing works out about right for the January window.</p>
+            <p>We also treat the discount as a one time asset. Once the return is announced, the reason to hold an oversized position has been spent, and the marginal dollar belongs where the earnings are. That rotation is at the bottom of this tab.</p>
+          </article>
+
+          <article class="pf-insight">
+            <p class="pf-insight-no">Prong 02</p>
+            <h3 class="pf-insight-h">The scarcity moved down the stack</h3>
+            <p>Everything above is about a discount. This is about the cash.</p>
+            <p>Through 2025 and the first half of 2026 the AI trade was a single variable: accelerator units, and whoever could supply them took the rent. By this autumn the binding constraint has moved down the stack, into three inputs that sit underneath the accelerator, and the market has not finished repricing the move. That is the trade we are actually in.</p>
+            <p><b>Memory is the first.</b> HBM revenue has gone from about $4bn in 2023 to an estimated $77bn this year and $106bn next. Blended HBM pricing is guided up more than 120% in 2027, capacity is sold out far enough forward that the business has stopped behaving like memory, and the codependency with the logic die means buyers can no longer swap suppliers the way they swap commodity DRAM. Micron's book is the proof of the shift: twenty-six customer agreements covering more than a third of estimated revenue through 2030, all of them with take-or-pay terms.</p>
+            <p><b>Interconnect is the second.</b> The AI networking and interconnect market goes from $37.9bn in 2024 to a forecast $279.8bn in 2027. The network interface and DPU line alone more than doubles next year to $57.4bn. The pipes are growing faster than the thing they connect, because a cluster's value is set by how well it shares work rather than by how fast one rack runs, and every step up in platform bandwidth drags the physical layer with it.</p>
+            <p><b>Custom silicon is the third.</b> Amazon's custom chip business is above a $25bn annual run rate and every hyperscaler now has a programme. Inference is where the volume sits, inference rewards cost per token, and cost per token rewards silicon designed for one workload. That is a permanent second source next to the merchant GPU, and it is why the custom names belong in the book alongside the platform name rather than instead of it.</p>
+            <p>Underneath all three, demand is booked rather than forecast. Roughly $2.3tn of contracted future revenue sits behind $730bn of guided 2026 hyperscaler capex, up 78% on last year. That is not a forecast we have to believe. It is a book that has been signed.</p>
+            <p><b>Why this re-rates instead of just rallying.</b> Three things happen at once in December, and they multiply. Guidance raises 2027 numbers, because the contracts are already in place, so the call discloses a backlog rather than a hope. Contracted revenue lowers the rate at which those numbers are discounted, because the market pays less for certainty it cannot see. And the leadership discount comes out in the same window. Earnings up, discount rate down, twice over: that is a re-rating, and it is the reason both insights sit in one book instead of competing for the same dollars.</p>
+            <p>The return creates none of this. It changes the price the market is willing to pay for it, which is why the prongs are stacked rather than competing for the same dollars.</p>
+          </article>
+
+          <article class="pf-insight">
+            <p class="pf-insight-no">Prong 03</p>
+            <h3 class="pf-insight-h">The cascade, and why it lands in December</h3>
+            <p>Two correct ideas at the wrong time are worth nothing, so the third prong is sequence. The discount comes out on an announcement that has no date. The earnings arrive on dates that do.</p>
+            <p>The market does not re-rate a group on one print. One beat is idiosyncratic, two is a pattern, three is a sector. That is why the calendar matters more than any single number in it: three legs report on 1 December, the bellwether reports on the 9th, and the memory read lands on the 17th. By the third confirmation the group is being valued as a sector, and the names that have not yet reported get the multiple before they get the chance to disappoint.</p>
+            <p>Then the carry, which is structural rather than sentimental. CES in early January, the pre-announcement season, the January guidance calls, and the first public appearance of a returned chief executive, all with the same contracts still on the books. Attention does not have to persist for the thesis to work. The backlog does.</p>
+            <p>The order of the prongs is also the order of the trade. The return gives us the mark. December gives us the earnings. That is what lets the book move from a discount position to an earnings position without ever stepping out of the sector.</p>
+          </article>
+        </div>
+
+        <h4 class="pf-desk-h">The catalyst calendar</h4>
+        <p>Four of the five positions report inside seventeen days, on three dates. That compression is the whole timing argument: three independent confirmations in one fortnight are what move a group of stocks from a collection of beats to a sector, and the market rarely needs the third one to start moving.</p>
+        <div class="pf-cal-scroll">
+          <table class="pf-cal">
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Company</th><th scope="col">Leg</th><th scope="col">What we need to see</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="pf-cal-date">1 Dec</td><td><b>Marvell</b> MRVL</td><td>Custom silicon, optics</td><td>Custom AI revenue stepping up again, and 2027 commentary that names capacity rather than pipeline.</td></tr>
+              <tr><td class="pf-cal-date">1 Dec</td><td><b>Credo</b> CRDO</td><td>Interconnect</td><td>Attach per rack rising, with content per cluster growing into the next platform rather than peaking on this one.</td></tr>
+              <tr><td class="pf-cal-date">1 Dec</td><td><b>MongoDB</b> MDB</td><td>Consumption layer</td><td>Consumption growth reaccelerating as inference workloads land, not just new logos signed.</td></tr>
+              <tr><td class="pf-cal-date">9 Dec</td><td><b>Broadcom</b> AVGO</td><td>Custom ASIC, networking</td><td>AI revenue guided above the run rate, with a 2027 outlook that is contracted rather than aspirational.</td></tr>
+              <tr><td class="pf-cal-date">17 Dec</td><td><b>Micron</b> MU</td><td>Memory</td><td>HBM pricing held or raised into 2027, conventional DRAM still tight, take-or-pay coverage extending.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="pf-cal-note">Three prints on 1 December, the bellwether on the 9th, the memory read on the 17th. Marvell, Broadcom and Micron have confirmed their dates; Credo is on the consensus date and can move by a day or two, which does not change the argument. After that the carry is structural rather than sentimental: CES in early January, the pre-announcement season, and the first public appearance of a returned chief executive, with the same contracts still on the books. We expect the move to run through January at least, with December doing the work and January doing the advertising.</p>
+
+        <h4 class="pf-desk-h">Why these names</h4>
+        <p>Each position owns a different scarce input, so the book is a portfolio of bottlenecks rather than five versions of the same bet.</p>
+        <ul class="pf-legs">
+          <li><span class="pf-leg-t">MU</span><span><b>Memory.</b> The scarcest input of 2027, with contractual floors under the price. The highest operating leverage in the book to a pricing cycle that has stopped behaving like one.</span></li>
+          <li><span class="pf-leg-t">AVGO</span><span><b>Custom ASIC and networking.</b> The second source, and the largest single confirmation event in the calendar. Also the most crowded story, which is why it is the smallest ticket.</span></li>
+          <li><span class="pf-leg-t">MRVL</span><span><b>Custom silicon and optics.</b> The same leg as Broadcom at a fraction of the market value, so the same disclosure moves it further.</span></li>
+          <li><span class="pf-leg-t">CRDO</span><span><b>The physical layer.</b> Attach per rack is the purest read on cluster scale-out, and the highest beta to a bandwidth step-up.</span></li>
+          <li><span class="pf-leg-t">MDB</span><span><b>The consumption layer.</b> The only leg that earns from inference volume without needing capex to keep rising, which is what stops the book from being a single-factor bet on hardware. Sold on 3 December, with the proceeds split between Marvell and Micron.</span></li>
+          <li><span class="pf-leg-t">NVDA</span><span><b>The platform.</b> The only position exposed to all three prongs: it owns the scarcest layer of the stack, it carries the discount that comes out on the return, and it is where we were most willing to be wrong in size.</span></li>
+        </ul>
+        <p class="pf-legs-note">NVIDIA is still about a quarter of the book, second only to Marvell after the rotation, because it is where we are most confident and most willing to be sized, not because it is the famous name. Marvell took the largest weight on 3 December when the NVIDIA gain and the MongoDB stake moved into it. Micron sits beside NVIDIA at a fifth, which is deliberate: we do not know which bottleneck tightens first, so we own both and let the December prints tell us. Credo holds fifteen per cent, and Broadcom holds what was left of the $20,000, which is why it is the smallest position at about an eighth.</p>
+
+        <h4 class="pf-desk-h">What happens when he returns</h4>
+        <p>We plan to shave NVIDIA once the return is confirmed and rotate the proceeds into the other four. The reason is not that we stop liking the company. It is that the position was sized for an event, and once the event happens it is sized for the wrong thing.</p>
+        <p>Before the return, an overweight in the platform buys the discount coming out of the whole complex. After it, that discount is in the price and the marginal dollar earns more in the names that report in December. The four are where the earnings are: memory pricing, custom silicon ramps, attach per rack. Those are numbers that can beat. A multiple that has already re-rated cannot.</p>
+        <p>The trim would be into strength rather than into a stop, and we would keep a core position rather than exiting, because the second order effect of a returned founder is a company that can commit again, and that is worth owning through the following year. The overweight goes. The thesis does not.</p>
+
+        <h4 class="pf-desk-h">What we did not buy</h4>
+        <p>AMD is the same factor as NVIDIA without the political catalyst, so it would have doubled the position we already have. TSMC owns every leg of the stack but not the scarcity rent, and it is already the largest weight in the benchmark. Server assemblers have no pricing power in a shortage. Standalone optics names carry balance sheets we did not want to underwrite to express a view about attach rates, which is why that exposure sits in Credo instead.</p>
+
+        <h4 class="pf-desk-h">What would prove this wrong</h4>
+        <ul class="pf-falsifiers">
+          <li>Micron guides HBM pricing flat or lower into 2027. Prong two fails on its most important leg.</li>
+          <li>Broadcom's AI revenue guide implies deceleration from the current run rate, which would break the custom silicon leg and the sector narrative in the same call.</li>
+          <li>Credo's content per rack stops growing, which would mean the interconnect market is priced for a step-up that is not coming.</li>
+          <li>MongoDB's consumption growth decelerates for a second quarter, which would put the software leg back in the capex cycle instead of above it.</li>
+          <li>The return does not happen by mid-January. Prong one fails, the overweight has no event to pay for it, and the book becomes a fundamentals trade with less upside and a lower multiple.</li>
+        </ul>
+      </div>
+
+      <div class="pf-panel" id="panelNote" role="tabpanel" aria-labelledby="tabNote" hidden>
+        <article class="pf-note">
+          <p class="pf-note-meta">Prong one in full · 20 November 2026 · written before the return</p>
+          <h3 class="pf-note-title">The Return: why NVIDIA reinstates Jensen Huang</h3>
+          <p class="pf-note-stand">A structural assessment of the absence, the coverage that followed it, and what a return is worth.</p>
+
+          <h4>Position</h4>
+          <p>Jensen Huang comes back to NVIDIA. Not because the case against him weakens, but because every party with the power to end the absence has a stronger interest in ending it than in letting it run. The absence was engineered as an interregnum, not a rupture, and interregnums end. My estimate is that the return is announced inside the window between the completion of the transition and the next scheduled earnings date, and that it is staged as two events rather than one.</p>
+          <p>The reasoning that follows is deliberately narrow. I am not arguing about whether he should return, or whether the allegations were fair. I am arguing about what the structure of the last few months predicts, because structure is the only part of this that is not a matter of taste.</p>
+          <p>Five things carry the weight:</p>
+          <ul>
+            <li>Nothing in the mechanics of the exit was built to be permanent.</li>
+            <li>The story did not collapse under refutation. It starved, on a schedule.</li>
+            <li>The White House needs a counterparty more than it needs a principle.</li>
+            <li>The board's cheapest route out of its own exposure is the return of the man it removed.</li>
+            <li>The cost of refusing now sits with parties the board cannot outwait.</li>
+          </ul>
+
+          <h4>I. The shape of the absence predicts the shape of the return</h4>
+          <p>Permanent removals look different from suspensions, and the difference is visible in paperwork rather than press releases.</p>
+          <p>A permanent exit names a successor with a mandate. It rewrites the strategy language, because the new leader needs room to be seen doing something else. It takes impairments, sells non-core assets, restructures reporting lines and lets the founder's inner circle leave on a schedule. Above all, it produces a story the company is willing to repeat for years.</p>
+          <p>Almost none of that happened. What happened instead was a holding pattern: an acting structure, decisions deferred rather than reversed, commitments rolled forward, the language of the company left largely intact. That is not how institutions bury a leader. That is how they park one.</p>
+          <p>The contingency planning that was reported in advance is the strongest single signal in the file, and it is systematically misread. Commentators treat preparation as evidence of severity. It is the opposite. Preparation is a cost, and costs are only paid against live branches. A government does not pre-position a market response for an event it believes is finished. A board does not rehearse two versions of a succession for a man it intends to lose. Both prepared because both expected the absence to be a phase with a known exit, and the work they did was the work of managing the phase, not of administering a death.</p>
+          <p>There is a second, quieter tell. During a genuine rupture, the people around a founder start describing the future without him, and they do it within weeks, because their own careers require it. That did not happen here at the scale it should have. The senior layer kept talking about the company in his grammar. When the operating vocabulary of an institution does not change, the institution has not changed its mind about who it belongs to.</p>
+
+          <h4>II. How the story disappeared, and when</h4>
+          <p>The article did not fail. It was consumed and then abandoned, and the two are different events with different causes.</p>
+          <div class="pf-cal-scroll">
+            <table class="pf-cal">
+              <thead><tr><th scope="col">Window</th><th scope="col">What happened</th><th scope="col">Why it matters</th></tr></thead>
+              <tbody>
+                <tr><td class="pf-cal-date">T-21 to T-8</td><td>Counsel and the administration are briefed that a piece is coming. Contingency work begins on both sides.</td><td>The lead time is the whole story. Nobody pre-briefs for a story they intend to fight in public.</td></tr>
+                <tr><td class="pf-cal-date">T-7 to T-1</td><td>Positions are set, statements drafted, the tape watched for pre-event drift.</td><td>Both sides arrive at publication already organised. A scandal is dangerous when it catches people mid-sentence.</td></tr>
+                <tr><td class="pf-cal-date">Day 0</td><td>Publication. Full cycle. The piece lands as a political story with a market hook.</td><td>The match is struck, but a match is not a fire.</td></tr>
+                <tr><td class="pf-cal-date">Day 1 to 3</td><td>Coverage plateaus. Every follow-up needs a named source or a new document.</td><td>The plateau is where these stories usually die, and it is decided by supply, not by appetite.</td></tr>
+                <tr><td class="pf-cal-date">Day 4 to 9</td><td>The single source who gave the account its spine stops talking. No second document surfaces.</td><td>Starvation. There is no second-day fact, so there is no second-day story.</td></tr>
+                <tr><td class="pf-cal-date">Day 10 to 21</td><td>The cycle substitutes. A macro print, a capex headline, an earnings date takes the space.</td><td>Attention is finite and the newsroom is a business. The story is now a Washington item.</td></tr>
+                <tr><td class="pf-cal-date">Day 22 onward</td><td>The matter is absorbed into process language: reviews, referrals, ongoing.</td><td>Once a story is a process, it stops being news and becomes background.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The mechanism is worth stating precisely, because it is the part most people get wrong. American political scandals do not die of denial. They die of starvation. A story survives on a daily ration of one new fact: a document, a witness, a contradiction, a resignation. When the ration stops, the story does not lose the argument, it loses its slot. Coverage of this kind has a half-life measured in days, and the half-life shortens the moment the principals stop producing fresh material.</p>
+          <p>Here the ration stopped almost on cue. The source went quiet in the same week the coverage flattened, which is either the most expensive coincidence of the year or the thing the pre-briefing window was for. And the tape refused to confirm the scandal, which is the decisive input for any financial publication. When the market marks the news as immaterial, the story is downgraded from an event to a dispute, and disputes live on the opinion pages, where they cannot hurt anyone.</p>
+          <p>The timing was not accidental either. A story that breaks before a transition belongs, in the reader's mind, to the outgoing arrangement. A story that breaks after it belongs to the incoming one. That is precisely the outcome the incoming side cannot accept and the outgoing side has no reason to defend. The window between publication and the handover is the only period in which the story can be closed without anyone being seen to close it. Everyone involved understood that the clock, not the merits, was the thing to manage.</p>
+          <p>The private allegations were the newest material in the file and the least institutionally anchored, which is why they were absorbed rather than escalated. New allegations have no constituency yet. They have no committee, no staff, no years of positional warfare behind them. They are also the easiest to file under a category that ends the argument: private conduct, private citizen. That framing is not a defence, it is a container, and containers are what you reach for when you need a matter to stop moving.</p>
+
+          <h4>III. Why the administration wants him back</h4>
+          <p>The White House does not need Jensen Huang to be innocent. It needs a counterparty.</p>
+          <p>This is the least sentimental part of the case and the most reliable. Governments transact with people who can say yes. An acting structure cannot say yes to a ten-year commitment, cannot credibly promise a build, cannot stand next to a head of state in a photograph and be believed. Every week of the interregnum, the administration's industrial policy loses a signature and gains a committee. That is an operational problem before it is a political one.</p>
+          <p>There is also the narrative. The administration has staked a great deal on the proposition that the artificial intelligence buildout is real, American, and winning. A leaderless champion is a bad advertisement for that proposition, and worse, it hands the other side a clean line: the flagship cannot even govern itself. The cheapest fix is not a new champion. It is the old one, restored, with the added advantage that he now owes the restoration to the people who permitted it.</p>
+          <p>That debt is the point. A man who returns without having been cleared returns as a guest in his own company, and guests are manageable. The administration gains, in one move, a counterparty it can transact with, a story of competence restored, and a permanent piece of leverage over the most important private actor in the sector. Compare that with the alternative: an adversary with nothing to lose, no office, no board seat, and a grievance, speaking freely for the next decade. No rational political operation chooses the second.</p>
+          <p>The lever is licensing. Nothing about export permissions, sovereign deals or procurement access is automatic, and none of it has to be stated as a condition. It never is. It is simply understood that the environment in which a returned chief executive operates will be either frictionless or tiring, and that the difference is decided by people who are not required to explain themselves.</p>
+
+          <h4>IV. Why the board wants him back</h4>
+          <p>Boards are not loyal and they are not sentimental. They are exposed, and exposure is what they optimise against.</p>
+          <p>The board has a specific problem that no succession consultant can solve. If the absence destroys value, the directors own it. Every quarter of drift converts a decision they made once into a decision they are making continuously, and there is no version of that story in which the directors come out well. A return is the only available narrative that converts a governance failure into a homecoming. It lets the same people who removed him be the people who brought him back, which is the single cheapest reputation repair in corporate life.</p>
+          <p>Then there is the bench. The internal candidates are operators, and good ones, but the company's position was not built by operational excellence. It was built by a willingness to concentrate the entire institution on a bet that looks irrational for eighteen months. That is a founder function. It cannot be delegated to a committee, because a committee's job is to price the downside, and the bet only works if someone refuses to. Boards discover this late, always, and then pay whatever the founder asks.</p>
+          <p>The drift is measurable if you know where to look. Commitments that needed a signature in the spring are now described as under review. Senior hiring has slowed at exactly the layer that owns the next platform. Partners have started writing continuity language into agreements, which is the polite institutional way of saying they do not believe the current arrangement is permanent. None of this shows up as a crisis. All of it shows up as a company that has stopped making the kind of decision that made it.</p>
+
+          <h4>V. Stakeholders convert a preference into a probability</h4>
+          <p>Support from outside the boardroom does not change the merits of the case. It changes the cost of saying no, and boards respond to cost.</p>
+          <p>The coalition is broad enough to be decisive. Customers need a counterparty who can commit beyond the current planning horizon. Suppliers need a roadmap they can build a fab against. Sovereign funds need a face they can justify to a cabinet. The sell side needs a story it can model. Employees need a reason to turn down the offer from the competition. Each of these groups is individually manageable. Together they define the environment in which the board must operate, and no director wants to be the one who explains to a sovereign investor why the company is staying the course.</p>
+          <p>This is where the earlier read of the situation, that the external support made a return considerably more probable, turns out to have been the right frame. The mistake most observers made was to treat stakeholder sympathy as sentiment, a mood that might fade. It is not a mood. It is a queue of people with budgets, and budgets do not fade, they get spent elsewhere.</p>
+
+          <h4>VI. The contrast principle, and why the return reads as a boom</h4>
+          <p>Human beings do not evaluate states. They evaluate differences, and the reference point is whatever they were looking at last.</p>
+          <p>Before the absence, every problem in the sector looked like evidence of fragility: the valuation, the customer concentration, the power constraints, the circular financing, the export regime. Each was read against a baseline of continuity, so each looked like a crack in something that was supposed to be solid. Then the baseline moved. The thing the market actually priced, it turned out, was not any of those problems. It was the person. Once he was gone, the same list of problems stopped looking like fragility and started looking like weather.</p>
+          <p>That is the contrast effect doing real work on real capital. The absence manufactured a worse counterfactual, and a worse counterfactual makes the original asset cheaper in relative terms even though nothing about it improved. When he returns, the comparison the market makes is not NVIDIA today versus NVIDIA in May. It is NVIDIA with him versus the thing we just watched. Against that second reference point, the same risks are trivial, the same growth is impressive, and the same multiple is defensible. The boom is not caused by new information. It is caused by the removal of a fear that had to be experienced before it could be priced.</p>
+          <p>The contrast runs in the other direction too, and this is the part that matters for what he can do next. He returns to an institution that has publicly demonstrated it needs him. No founder gets to be told that while still in office. Every concession he could not have asked for in the spring is now available, because the alternative has been seen and priced. The absence was, in the coldest possible reading, the most effective piece of positioning of his career.</p>
+
+          <h4>VII. When, and on what trigger</h4>
+          <p>I expect a staged return, not a single announcement, and I expect it inside a defined window.</p>
+          <p>Sequence first. The legal matters close into a form that allows movement without a finding. The board resolves. An announcement describes a transition rather than a restoration, because the word return concedes that the absence was a mistake. A first phase puts him in a chair that carries authority without operational liability, which lets the market price the news twice: once on the announcement, once on the operating role. Companies learn this trick from governments, and they use it whenever the underlying event is contested.</p>
+          <p>The window is bounded by two dates. On one side, the completion of the transition, because a return before it hands the story back to the people who are leaving. On the other, the earnings calendar, because the first quarter after a return has to be a print he owns, and a print he owns has to be preceded by enough time to touch the numbers. Between those two bounds there is a gap of a few weeks, and that gap is where this happens.</p>
+          <p>The triggers that pull it earlier are specific. A break in the share price that puts the board's seats in question compresses the timeline, because directors act on their own risk first. A customer stating publicly that it needs a counterparty does the same, because it removes the board's ability to describe the problem as sentiment. A political signal, however deniable, is the fastest of all, because it tells the board that the cost of waiting has become a cost of refusing.</p>
+
+          <h4>VIII. What a blank slate is actually worth</h4>
+          <p>The phrase people use is that he comes back to a clean slate. It is more precise than that. He comes back to a slate that has already been wiped by someone else, and the wiping is the asset.</p>
+          <p>The people who would have resisted the next reorganisation are gone. Not because he removed them, but because the interregnum removed them, and the interregnum is not his responsibility. That matters enormously. A returning founder who clears house is a man settling scores. A returning founder who inherits a house already cleared is a man inheriting a mandate. Same outcome, entirely different political cost, and the difference is worth more than any severance package.</p>
+          <p>The matters that would have caused him trouble are spent. The article has run, the cycle has closed, the allegations have been contained, the market has voted. There is no second reveal waiting with the same charge, because the charge has already been discharged in public and the public has moved on. What remains is a set of open files, and open files are administratively inconvenient rather than existentially dangerous, provided nobody is looking.</p>
+          <p>And there is no internal opposition with standing. Everyone who holds a senior position now was appointed during the absence. Their authority derives from the arrangement that ended. That does not make them loyal in any sentimental sense, but it does make them quiet, and quiet is all a founder needs in the first year.</p>
+          <p>So he returns with full control, no internal counterweight, a public mandate conferred by the market's own panic, a government that prefers him to the alternative, and a set of terms he could not have imagined asking for six months earlier. In the narrow sense of positional power, he is stronger on return than he was on exit. That is not a paradox. It is what a well-managed suspension is designed to produce.</p>
+          <p>The cost is real, though, and it is the thing the bulls will miss. Permanence has been priced. The market now knows that the key-man risk is not theoretical, and it will apply a discount to any future absence for as long as he is there. The return raises the level of the asset and raises the volatility of the narrative at the same time. A company that has been shown to be interruptible is worth more with its founder back and less without him, and that spread does not close.</p>
+
+          <h4>IX. Two concerns that survive the return</h4>
+          <p>The first is the terms. A return that requires a monitor, a recusal, or a disclosed arrangement binds exactly the functions that make him valuable: the sovereign conversations, the export negotiations, the deals that need a principal rather than a process. A chief executive who cannot touch the government-facing surface of his own company is a chief executive with a hole in the middle. Nobody will say this out loud, and the market will not price it until the first deal that should have closed does not.</p>
+          <p>The second is that the coalition which removed him still exists, and it now knows the mechanism works. Deterrence is a one-time asset. A man who has been removed once can be removed again, and the next attempt does not need to be true to be effective, because the precedent has already been set. That is a permanent discount on his tenure, and it is the strongest argument against reading the return as a restoration of the old arrangement. It is not. It is a new arrangement with a shorter leash.</p>
+          <p>The unresolved private matters sit underneath both. They are contained rather than closed, and containment has an expiry that nobody controls.</p>
+
+          <h4>How it gets played</h4>
+          <p>The interesting question is not whether there will be an admission. There will not be. The question is what replaces one.</p>
+          <p>The settlement structure does the work. A resolution that imposes obligations without a finding lets every party describe the outcome as vindication while conceding nothing. The language will be about moving forward, resolving outstanding matters, and confidence in a process, and it will be written by people who know that the words are the deliverable. Then the framing inverts: the apology becomes an expression of trust in the institution, the penalty becomes a contribution to closure, and the whole thing is presented as the system working rather than a man being handled.</p>
+          <p>The co-signature matters more than the words. If the government is visibly comfortable with the arrangement, then any future critic is not attacking a private citizen, he is attacking a settlement the administration has endorsed. That is a much more expensive position to hold, and it is why the political side will be allowed to be seen, just enough, without ever being named as a party.</p>
+          <p>And the contrast does the last of it. A public that has just watched an interregnum does not want purity. It wants competence, and it will extend considerable latitude to anyone who appears to restore it. Scandal tolerance is cyclical, and this cycle has just been reset by the thing everyone was afraid of. That is the final reason the return holds: not because the questions were answered, but because the alternative was sampled, and nobody liked the taste.</p>
+
+          <h4>What I am watching</h4>
+          <ul>
+            <li>The first senior appointment made without a search process. It signals that the interregnum is over before the announcement says so.</li>
+            <li>Any partner agreement that drops continuity language. It means the counterparties have been told.</li>
+            <li>A shift from review to resolved in the company's own description of the legal matters. That is the gate.</li>
+            <li>A political comment that is deniable but specific. It is always the fastest trigger.</li>
+            <li>The first quarter that beats without an explanation attached. That is the print he owns, and it is the last piece of the sequence.</li>
+          </ul>
+          <p>If three of those five appear inside the window, the announcement is not a question of whether. It is a question of staging.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="pf-how" aria-labelledby="howH">
+      <h2 class="pf-how-title" id="howH">How the book is run</h2>
+      <p class="pf-how-body">We run a pod model: five analysts and me, with me serving as portfolio manager, acting on a three-month horizon that runs from the 20 November close through the January guidance season. Five positions, one sector. Positions are weighted by the dollars committed rather than equally, so Marvell is the largest at a little over a quarter of the book and Broadcom the smallest. The book is marked to market here while the market is open.</p>
+    </section>
+
+    <p class="pf-fineprint">Prices come from Yahoo Finance through this site's own proxy and refresh every 30 seconds while the market is open. Quotes are indicative and can lag or miss a print, so they are not a custodian statement. Nothing on this page is investment advice.</p>
+  </div>
+</main>
+<script src="script.js" defer></script>
+<script>
+(function () {
+  "use strict";
+
+  var PURCHASE = Date.parse("2026-11-20T21:00:00Z");
+  var ROTATION = Date.parse("2026-12-03T17:00:00Z");
+
+  /* Each position is a stack of lots, so a trade adds a lot instead of rewriting the average.
+     3 December: $1,000 of the NVIDIA gain into Marvell; the whole MongoDB stake split half into
+     Marvell and half into Micron. Fills are the 12:00 ET quotes that day. */
+  var BOOK = [
+    { t: "MU",   name: "Micron",   sub: "Memory and HBM",
+      lots: [{ size: 3000,    basis: 594.51, t: 0 },
+             { size: 1398.76, basis: 769.32, t: ROTATION }] },
+    { t: "MRVL", name: "Marvell",  sub: "Custom silicon, optics",
+      lots: [{ size: 3000,    basis: 122.28, t: 0 },
+             { size: 1000,    basis: 164.01, t: ROTATION },
+             { size: 1398.76, basis: 164.01, t: ROTATION }] },
+    { t: "NVDA", name: "NVIDIA",   sub: "Accelerated compute",
+      lots: [{ size: 4503.3,  basis: 125.53, t: 0 },
+             { size: 829.9,   basis: 125.53, t: 0, exit: ROTATION }] },
+    { t: "CRDO", name: "Credo",    sub: "Active electrical cables",
+      lots: [{ size: 3000,    basis: 99.86,  t: 0 }] },
+    { t: "AVGO", name: "Broadcom", sub: "Custom ASICs, networking",
+      lots: [{ size: 2666.6,  basis: 304.41, t: 0 }] },
+    { t: "MDB",  name: "MongoDB",  sub: "Data layer", closed: true,
+      lots: [{ size: 3000, basis: 285.58, t: 0, exit: ROTATION }] }
+  ];
+  BOOK.forEach(function (b) {
+    b.size = 0;
+    b.shares = 0;
+    b.lots.forEach(function (l) {
+      if (l.exit) return;
+      b.size += l.size;
+      b.shares += l.size / l.basis;
+    });
+    b.basis = b.shares ? b.size / b.shares : 0;
+  });
+  function positions() { return BOOK.filter(function (b) { return !b.closed; }); }
+  function heldShares(b, ts) {
+    var s = 0;
+    for (var i = 0; i < b.lots.length; i++) {
+      var l = b.lots[i];
+      if (l.t <= ts && !(l.exit && ts >= l.exit)) s += l.size / l.basis;
+    }
+    return s;
+  }
+
+  var INDICES = [
+    { t: "^NDX",  name: "Nasdaq-100",      tag: "Benchmark", bench: true },
+    { t: "^NDXT", name: "Nasdaq-100 Tech", tag: "Tech" },
+    { t: "^GSPC", name: "S&P 500",         tag: "Broad market" }
+  ];
+
+  var BENCHES = [
+    { t: "^NDX",  short: "NDX",  name: "Nasdaq-100" },
+    { t: "^NDXT", short: "NDXT", name: "Nasdaq-100 Tech" },
+    { t: "^GSPC", short: "SPX",  name: "S&P 500" }
+  ];
+  function benchMeta(t) {
+    for (var i = 0; i < BENCHES.length; i++) if (BENCHES[i].t === t) return BENCHES[i];
+    return null;
+  }
+
+  var FALLBACK = {
+    MU: 683.11, MRVL: 142.03, NVDA: 165.27, CRDO: 120.40, MDB: 304.315, AVGO: 307.725,
+    "^NDX": 26711.29, "^NDXT": 14408.44, "^GSPC": 7231.15
+  };
+  var COLORS = ["#5ee6a1", "#7cc4ff", "#e6c68a", "#b79bff", "#ffa07a", "#8fe3d2"];
+  var MIN_SESSIONS = 5;
+
+  var state = {
+    quotes: {},
+    intraday: null,
+    daily: null,
+    offline: false,
+    asOf: null,
+    pinned: null,
+    bench: "^NDX",
+    chart: null,
+    animated: false
+  };
+
+  function $(id) { return document.getElementById(id); }
+  function nf(n, d) { return Number(n).toLocaleString("en-US", { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); }
+  function usd(n, d) { return "$" + nf(Math.abs(n), d === undefined ? 2 : d); }
+  function signedUsd(n, d) { return (n >= 0 ? "+" : "-") + usd(n, d); }
+  function signedPct(n, d) { return (n >= 0 ? "+" : "-") + Math.abs(n * 100).toFixed(d === undefined ? 2 : d) + "%"; }
+  function tone(n) { return n >= 0 ? "up" : "down"; }
+  function timeET(ts) {
+    if (!ts) return "";
+    return new Date(ts * 1000).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) + " ET";
+  }
+  function marketOpen() {
+    var parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "numeric", hour12: false }).formatToParts(new Date());
+    var get = function (k) { var p = parts.find(function (x) { return x.type === k; }); return p ? p.value : ""; };
+    var day = get("weekday");
+    var mins = parseInt(get("hour"), 10) * 60 + parseInt(get("minute"), 10);
+    return day !== "Sat" && day !== "Sun" && mins >= 570 && mins < 960;
+  }
+
+  /* ---------- math over the book ---------- */
+
+  function rows() {
+    return positions().map(function (b) {
+      var price = (state.quotes[b.t] && state.quotes[b.t].price) || FALLBACK[b.t];
+      var value = b.shares * price;
+      return {
+        b: b,
+        price: price,
+        prevClose: (state.quotes[b.t] && state.quotes[b.t].prevClose) || b.basis,
+        value: value,
+        cost: b.size,
+        pnl: value - b.size,
+        pct: price / b.basis - 1
+      };
+    });
+  }
+  function totals(rs) {
+    var value = 0, cost = 0;
+    rs.forEach(function (r) { value += r.value; cost += r.cost; });
+    return { value: value, cost: cost, pnl: value - cost, pct: value / cost - 1 };
+  }
+  function sharesSum() { return positions().reduce(function (a, b) { return a + b.shares; }, 0); }
+
+  function aggregate(hist) {
+    var syms = BOOK.map(function (b) { return b.t; });
+    var base = hist[syms[0]];
+    if (!base || !base.t || base.t.length < 2) return null;
+    var ts = base.t;
+    var aligned = syms.map(function (s) {
+      var h = hist[s];
+      if (!h || !h.t) return null;
+      var map = new Map();
+      for (var i = 0; i < h.t.length; i++) map.set(h.t[i], h.c[i]);
+      var last = null;
+      return ts.map(function (t) { var v = map.get(t); if (v !== null && v !== undefined) last = v; return last; });
+    });
+    var out = [];
+    for (var i = 0; i < ts.length; i++) {
+      var ok = true, v = 0;
+      for (var j = 0; j < aligned.length; j++) {
+        if (!aligned[j] || aligned[j][i] === null || aligned[j][i] === undefined) ok = false;
+        else v += heldShares(BOOK[j], ts[i] * 1000) * aligned[j][i];
+      }
+      if (ok) out.push({ t: ts[i] * 1000, v: v });
+    }
+    return out;
+  }
+
+  function benchmarkSeries(hist, key) {
+    var h = hist && hist[key];
+    if (!h || !h.t) return null;
+    var map = new Map();
+    for (var i = 0; i < h.t.length; i++) if (typeof h.c[i] === "number") map.set(h.t[i] * 1000, h.c[i]);
+    var base = null;
+    map.forEach(function (v, ts) { if (ts <= PURCHASE && (base === null || ts > base.ts)) base = { ts: ts, v: v }; });
+    if (!base) {
+      var first = null;
+      map.forEach(function (v, ts) { if (first === null) first = { ts: ts, v: v }; });
+      base = first;
+    }
+    return base ? { base: base, map: map } : null;
+  }
+
+  function indexSinceFriday(t) {
+    var q = state.quotes[t];
+    var bench = benchmarkSeries(state.daily, t);
+    if (!q || !bench) return null;
+    return { level: q.price, pct: q.price / bench.base.v - 1, base: bench.base.v };
+  }
+
+  /* ---------- render ---------- */
+
+  function renderKPIs() {
+    var rs = rows(), tt = totals(rs);
+
+    var word = $("pfTitleWord");
+    if (word) word.className = tt.pct > 0.02 ? "is-up" : (tt.pct < -0.02 ? "is-down" : "is-flat");
+    $("kpiValue").textContent = usd(tt.value, 0);
+    $("kpiValueSub").textContent = "cost " + usd(tt.cost, 2) + " · fully invested";
+
+    var pnlEl = $("kpiPnl");
+    pnlEl.textContent = signedUsd(tt.pnl, 0);
+    pnlEl.className = "pf-kpi-value is-num " + tone(tt.pnl);
+    $("kpiPnlPct").textContent = signedPct(tt.pct) + " against Friday's close";
+
+    var bMeta = state.bench === "off" ? null : benchMeta(state.bench);
+    var bIdx = bMeta ? indexSinceFriday(bMeta.t) : null;
+    var vsEl = $("kpiVs");
+    if (bMeta && bIdx) {
+      var excess = tt.pct - bIdx.pct;
+      vsEl.textContent = (excess >= 0 ? "+" : "-") + Math.abs(excess * 100).toFixed(1) + " pts";
+      vsEl.className = "pf-kpi-value is-num " + tone(excess);
+      $("kpiVsSub").textContent = bMeta.name + " " + signedPct(bIdx.pct, 1) + " over the same window";
+    } else {
+      vsEl.textContent = "n/a";
+      vsEl.className = "pf-kpi-value is-num";
+      $("kpiVsSub").textContent = "benchmark line off";
+    }
+
+    var best = rs.slice().sort(function (a, b) { return b.pct - a.pct; })[0];
+    var bestEl = $("kpiBest");
+    bestEl.textContent = best.b.t + " " + signedPct(best.pct, 1);
+    bestEl.className = "pf-kpi-value is-num " + tone(best.pct);
+    $("kpiBestSub").textContent = best.b.name + " · " + signedUsd(best.pnl, 0);
+
+    var chip = $("liveChip"), text = $("liveText");
+    if (state.offline) {
+      chip.className = "pf-live is-off";
+      text.textContent = "snapshot";
+      $("tableAsOf").textContent = "prices unavailable, showing last snapshot";
+    } else if (marketOpen()) {
+      chip.className = "pf-live";
+      text.textContent = "live · " + timeET(state.asOf);
+      $("tableAsOf").textContent = "prices as of " + timeET(state.asOf);
+    } else {
+      chip.className = "pf-live is-closed";
+      text.textContent = "closed · " + timeET(state.asOf);
+      $("tableAsOf").textContent = "last close " + timeET(state.asOf);
+    }
+  }
+
+  function renderIndices() {
+    $("indexStrip").innerHTML = INDICES.map(function (ix) {
+      var d = indexSinceFriday(ix.t);
+      if (!d) return '<li><span class="pf-index-name">' + ix.name + '</span><span class="pf-index-level">…</span></li>';
+      return '<li' + (ix.bench ? ' class="is-bench"' : '') + '>' +
+        '<span class="pf-index-top"><span class="pf-index-name">' + ix.name + '</span><span class="pf-index-tag">' + ix.tag + '</span></span>' +
+        '<span class="pf-index-level">' + nf(d.level, 2) + '</span>' +
+        '<span class="pf-index-delta ' + tone(d.pct) + '">' + signedPct(d.pct) + ' <em>since Friday</em></span>' +
+      '</li>';
+    }).join("");
+  }
+
+  function renderTable() {
+    var rs = rows(), tt = totals(rs);
+    rs.sort(function (a, b) { return b.value - a.value; });
+    $("posBody").innerHTML = rs.map(function (r) {
+      var w = r.value / tt.value;
+      return '<tr>' +
+        '<td><span class="pf-co">' + r.b.name + '</span><span class="pf-tick">' + r.b.t + ' · ' + r.b.sub + '</span></td>' +
+        '<td class="is-num"><span class="pf-weight"><span class="pf-weight-bar"><i style="width:' + (w * 100).toFixed(1) + '%"></i></span>' + (w * 100).toFixed(1) + '%</span></td>' +
+        '<td class="is-num">' + usd(r.b.size, 0) + '</td>' +
+        '<td class="is-num">' + nf(r.b.shares, 2) + '</td>' +
+        '<td class="is-num">' + usd(r.b.basis, 2) + '</td>' +
+        '<td class="is-num"><b>' + usd(r.price, 2) + '</b></td>' +
+        '<td class="is-num ' + tone(r.pct) + '">' + signedPct(r.pct) + '</td>' +
+        '<td class="is-num ' + tone(r.pnl) + '">' + signedUsd(r.pnl, 0) + '</td>' +
+        '<td class="is-num">' + sparkFor(r.b.t, r.pct) + '</td>' +
+      '</tr>';
+    }).join("");
+
+    $("footSize").textContent = usd(tt.cost, 2);
+    $("footShares").textContent = nf(sharesSum(), 2);
+    $("footCost").textContent = "";
+    $("footValue").textContent = usd(tt.value, 2);
+    $("footPct").innerHTML = '<span class="' + tone(tt.pct) + '">' + signedPct(tt.pct) + '</span>';
+    $("footPnl").innerHTML = '<span class="' + tone(tt.pnl) + '">' + signedUsd(tt.pnl, 0) + '</span>';
+  }
+
+  function sparkFor(symbol, pct) {
+    var h = state.intraday && state.intraday[symbol];
+    if (!h || !h.c) return '<span class="pf-dash">·</span>';
+    var vals = h.c.filter(function (v) { return typeof v === "number"; }).slice(-78);
+    if (vals.length < 3) return '<span class="pf-dash">·</span>';
+    var min = Math.min.apply(null, vals), max = Math.max.apply(null, vals), rng = max - min || 1;
+    var w = 66, hh = 20;
+    var pts = vals.map(function (v, i) { return (i / (vals.length - 1) * w).toFixed(1) + "," + (hh - (v - min) / rng * hh).toFixed(1); }).join(" ");
+    return '<svg class="pf-spark ' + tone(pct) + '" viewBox="0 0 ' + w + ' ' + hh + '" width="' + w + '" height="' + hh + '" aria-hidden="true"><polyline points="' + pts + '" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+  }
+
+  function renderDonut() {
+    var rs = rows(), tt = totals(rs);
+    var data = rs.map(function (r, i) { return { key: r.b.t, name: r.b.name, value: r.value, w: r.value / tt.value, color: COLORS[i % COLORS.length] }; })
+      .sort(function (a, b) { return b.w - a.w; });
+    var size = 190, cx = 95, cy = 95, r = 74, sw = 16, C = 2 * Math.PI * r, gap = 3, offset = 0;
+    var segs = data.map(function (d) {
+      var len = Math.max(d.w * C - gap, 0);
+      var seg = '<circle class="pf-seg" data-key="' + d.key + '" cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="' + d.color +
+        '" stroke-width="' + sw + '" stroke-linecap="round" stroke-dasharray="' + len.toFixed(2) + ' ' + (C - len).toFixed(2) +
+        '" stroke-dashoffset="' + (-offset).toFixed(2) + '" transform="rotate(-90 ' + cx + ' ' + cy + ')"/>';
+      offset += d.w * C;
+      return seg;
+    }).join("");
+    var active = state.pinned ? data.filter(function (d) { return d.key === state.pinned; })[0] : null;
+    var big = active ? (active.w * 100).toFixed(1) + "%" : usd(tt.value, 0);
+    var small = active ? usd(active.value, 0) : positions().length + " positions";
+    $("donut").innerHTML = '<svg viewBox="0 0 190 190" width="100%" height="100%" role="img" aria-label="Allocation by position">' +
+      '<circle cx="95" cy="95" r="' + r + '" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="' + sw + '"/>' + segs +
+      '<text x="95" y="91" text-anchor="middle" class="pf-donut-big">' + big + '</text>' +
+      '<text x="95" y="111" text-anchor="middle" class="pf-donut-small">' + (active ? active.name : "total") + ' · ' + small + '</text></svg>';
+
+    $("legend").innerHTML = data.map(function (d) {
+      return '<li data-key="' + d.key + '" tabindex="0" role="button" aria-label="' + d.name + ', ' + (d.w * 100).toFixed(1) + ' percent of book"' + (state.pinned === d.key ? ' class="is-on"' : '') + '>' +
+        '<span class="pf-dot" style="background:' + d.color + '"></span>' +
+        '<span class="pf-leg-name">' + d.name + '</span>' +
+        '<span class="pf-leg-val">' + (d.w * 100).toFixed(1) + '%</span>' +
+        '<span class="pf-leg-usd">' + usd(d.value, 0) + '</span></li>';
+    }).join("");
+
+    Array.prototype.forEach.call($("legend").children, function (li) {
+      var key = li.getAttribute("data-key");
+      var pin = function () { state.pinned = state.pinned === key ? null : key; renderDonut(); };
+      li.addEventListener("click", pin);
+      li.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pin(); } });
+      li.addEventListener("mouseenter", function () {
+        Array.prototype.forEach.call(document.querySelectorAll(".pf-seg"), function (s) { s.style.opacity = s.getAttribute("data-key") === key ? "1" : "0.3"; });
+      });
+      li.addEventListener("mouseleave", function () { if (!state.pinned) Array.prototype.forEach.call(document.querySelectorAll(".pf-seg"), function (s) { s.style.opacity = "1"; }); });
+    });
+  }
+
+  function renderContrib() {
+    var rs = rows();
+    var max = Math.max.apply(null, rs.map(function (r) { return Math.abs(r.pnl); })) || 1;
+    $("contrib").innerHTML = rs.sort(function (a, b) { return b.pnl - a.pnl; }).map(function (r) {
+      var w = Math.abs(r.pnl) / max * 50;
+      var left = r.pnl >= 0 ? 50 : 50 - w;
+      return '<li><span class="pf-c-name">' + r.b.name + '</span>' +
+        '<span class="pf-c-track"><i class="' + tone(r.pnl) + '" style="left:' + left.toFixed(1) + '%;width:' + w.toFixed(1) + '%"></i></span>' +
+        '<span class="pf-c-val ' + tone(r.pnl) + '">' + signedUsd(r.pnl, 0) + '</span>' +
+        '<span class="pf-c-pct">' + signedPct(r.pct, 1) + '</span></li>';
+    }).join("");
+  }
+
+  /* ---------- inception-only risk ---------- */
+
+  function dailySeries() {
+    if (!state.daily) return null;
+    var syms = BOOK.map(function (b) { return b.t; });
+    var base = state.daily[syms[0]];
+    if (!base || !base.t) return null;
+    var ts = base.t;
+    var aligned = syms.map(function (s) {
+      var h = state.daily[s];
+      if (!h || !h.t) return null;
+      var map = new Map();
+      for (var i = 0; i < h.t.length; i++) map.set(h.t[i], h.c[i]);
+      var last = null;
+      return ts.map(function (t) { var v = map.get(t); if (v !== undefined) last = v; return last; });
+    });
+    var out = [];
+    for (var i = 0; i < ts.length; i++) {
+      if (ts[i] * 1000 < PURCHASE - 86400000) continue;
+      var ok = true, v = 0;
+      for (var j = 0; j < aligned.length; j++) {
+        if (!aligned[j] || aligned[j][i] === null || aligned[j][i] === undefined) ok = false;
+        else v += heldShares(BOOK[j], ts[i] * 1000) * aligned[j][i];
+      }
+      if (ok) out.push({ t: ts[i] * 1000, v: v });
+    }
+    var etDate = function (ts) { return new Date(ts).toLocaleDateString("en-CA", { timeZone: "America/New_York" }); };
+    var today = etDate(Date.now());
+    out = out.filter(function (p) { return etDate(p.t) !== today; });
+    out.push({ t: Date.now(), v: totals(rows()).value });
+    return out;
+  }
+
+  function inceptionRisk() {
+    var series = dailySeries();
+    var tt = totals(rows());
+    var bMeta = state.bench === "off" ? null : benchMeta(state.bench);
+    var bIdx = bMeta ? indexSinceFriday(bMeta.t) : null;
+    var result = {
+      total: tt.pct,
+      excess: bIdx ? tt.pct - bIdx.pct : null,
+      sessions: 0,
+      dd: null,
+      sortino: null,
+      ann: null,
+      vol: null,
+      ready: false
+    };
+    if (series && series.length >= 1) {
+      var cost = totals(rows()).cost;
+      var track = state.intraday ? aggregate(state.intraday) : null;
+      if (track) track = track.filter(function (p) { return p.t >= PURCHASE; });
+      if (!track || !track.length) track = series;
+      var peak = cost, mdd = 0;
+      track.forEach(function (p) { peak = Math.max(peak, p.v); mdd = Math.min(mdd, p.v / peak - 1); });
+      result.dd = mdd;
+      result.sessions = series.length - 1;
+    }
+    if (series && series.length >= 2) {
+      var rets = [];
+      for (var i = 1; i < series.length; i++) rets.push(series[i].v / series[i - 1].v - 1);
+      var n = rets.length;
+      result.sessions = n;
+      if (n >= MIN_SESSIONS) {
+        var sum = 0;
+        for (var a = 0; a < n; a++) sum += rets[a];
+        var mean = sum / n;
+        var down = 0, variance = 0;
+        for (var b = 0; b < n; b++) {
+          down += Math.min(rets[b], 0) * Math.min(rets[b], 0);
+          variance += (rets[b] - mean) * (rets[b] - mean);
+        }
+        var ddDev = Math.sqrt(down / n);
+        var sd = Math.sqrt(variance / (n - 1));
+        result.sortino = ddDev > 0 ? (mean * 252) / (ddDev * Math.sqrt(252)) : null;
+        result.vol = sd * Math.sqrt(252);
+        result.ann = Math.pow(series[series.length - 1].v / series[0].v, 252 / n) - 1;
+        result.ready = true;
+      }
+    }
+    return result;
+  }
+
+  function renderRisk() {
+    var m = inceptionRisk();
+    var bMeta = state.bench === "off" ? null : benchMeta(state.bench);
+    $("riskExcessLabel").textContent = "Excess vs " + (bMeta ? bMeta.short : "benchmark");
+    $("riskTotal").textContent = signedPct(m.total);
+    $("riskTotal").className = tone(m.total);
+
+    if (m.excess === null) { $("riskExcess").textContent = "…"; }
+    else {
+      $("riskExcess").textContent = (m.excess >= 0 ? "+" : "-") + Math.abs(m.excess * 100).toFixed(1) + " pts";
+      $("riskExcess").className = tone(m.excess);
+    }
+
+    $("riskDd").textContent = m.dd === null ? "…" : (m.dd * 100).toFixed(2) + "%";
+    $("riskDd").className = m.dd === null ? "" : "down";
+
+    var gate = ' class="pf-gate"';
+    if (!m.ready) {
+      var left = Math.max(MIN_SESSIONS - m.sessions, 0);
+      var label = m.sessions + " of " + MIN_SESSIONS + " sessions";
+      $("riskSortino").innerHTML = "<span" + gate + ">builds in " + left + " <i>" + label + "</i></span>";
+      $("riskAnn").innerHTML = "<span" + gate + ">builds in " + left + " <i>" + label + "</i></span>";
+      $("riskVol").innerHTML = "<span" + gate + ">builds in " + left + " <i>" + label + "</i></span>";
+    } else {
+      $("riskSortino").textContent = m.sortino === null ? "n/a" : m.sortino.toFixed(2);
+      $("riskSortino").className = "is-num";
+      $("riskAnn").textContent = signedPct(m.ann, 1);
+      $("riskAnn").className = tone(m.ann);
+      $("riskVol").textContent = (m.vol * 100).toFixed(1) + "%";
+    }
+
+    $("sessionBar").style.width = Math.min(m.sessions / MIN_SESSIONS * 100, 100) + "%";
+    $("sessionChip").textContent = m.sessions <= 0 ? "Session 0 · opening mark" : "Session " + m.sessions + " since inception";
+    $("riskNote").textContent = m.ready
+      ? "Measured from Friday's close over " + m.sessions + " sessions and recomputed on every visit and every price refresh. Nothing on this panel is backtested."
+      : "Measured from Friday's close forward. Ratios report after " + MIN_SESSIONS + " closed sessions and then recompute on their own; nothing on this panel is backtested.";
+  }
+
+  /* ---------- chart ---------- */
+
+  function chartData() {
+    var cost = totals(rows()).cost;
+    var pts = state.intraday ? aggregate(state.intraday) : null;
+    var intradayCovers = !!(pts && pts.length && pts[0].t <= PURCHASE + 3600000);
+    if (!intradayCovers) pts = state.daily ? aggregate(state.daily) : null;
+    if (!pts) return null;
+    pts = pts.filter(function (p) { return p.t >= PURCHASE; });
+    if (!pts.length) return null;
+    if (!intradayCovers) {
+      /* Today's daily bar is stamped at the open, so end the line on the live book instead. */
+      var etDate = function (ts) { return new Date(ts).toLocaleDateString("en-CA", { timeZone: "America/New_York" }); };
+      var today = etDate(Date.now());
+      pts = pts.filter(function (p) { return etDate(p.t) !== today; });
+      pts.push({ t: Date.now(), v: totals(rows()).value });
+    }
+    if (pts[0].t > PURCHASE) pts.unshift({ t: PURCHASE, v: cost });
+
+    var meta = state.bench === "off" ? null : benchMeta(state.bench);
+    var benchPts = null;
+    if (meta) {
+      var bench = benchmarkSeries(state.intraday, meta.t) || benchmarkSeries(state.daily, meta.t);
+      if (bench) {
+        var bts = [];
+        bench.map.forEach(function (v, ts) { bts.push(ts); });
+        bts.sort(function (a, b) { return a - b; });
+        var benchAt = function (ts) {
+          var lo = 0, hi = bts.length - 1, found = -1;
+          while (lo <= hi) {
+            var mid = (lo + hi) >> 1;
+            if (bts[mid] <= ts) { found = mid; lo = mid + 1; } else { hi = mid - 1; }
+          }
+          return found < 0 ? bench.base.v : bench.map.get(bts[found]);
+        };
+        benchPts = pts.map(function (p) { return { t: p.t, v: cost * benchAt(p.t) / bench.base.v }; });
+      }
+    }
+    return { pts: pts, bench: benchPts, cost: cost, meta: meta };
+  }
+
+  function readout(i) {
+    var d = state.chart;
+    if (!d || !d.pts.length) return;
+    i = Math.max(0, Math.min(d.pts.length - 1, i == null ? d.pts.length - 1 : i));
+    var p = d.pts[i], diff = p.v - d.cost;
+    $("roBook").textContent = usd(p.v, 0);
+    $("roBook").className = tone(diff);
+    $("roCost").textContent = signedPct(p.v / d.cost - 1) + " · " + signedUsd(diff, 0);
+    $("roCost").className = tone(diff);
+    $("roBenchLabel").textContent = d.meta ? "vs " + d.meta.short : "vs benchmark";
+    if (d.bench) {
+      var excess = p.v / d.bench[i].v - 1;
+      $("roBench").textContent = (excess >= 0 ? "+" : "-") + Math.abs(excess * 100).toFixed(1) + " pts";
+      $("roBench").className = tone(excess);
+    } else {
+      $("roBench").textContent = "off";
+      $("roBench").className = "";
+    }
+    $("roTime").textContent = tickLabel(p.t, true);
+  }
+
+  function renderChart() {
+    var host = $("chart");
+    var d = chartData();
+    state.chart = d;
+    if (!d || d.pts.length < 2) {
+      host.innerHTML = '<p class="pf-empty">Chart loads with the first price feed.</p>';
+      return;
+    }
+    var pts = d.pts, cost = d.cost, bench = d.bench;
+    var w = host.clientWidth || 880;
+    var h = w < 560 ? 250 : 320;
+    var pad = { l: 54, r: 46, t: 18, b: 26 };
+    var iw = w - pad.l - pad.r, ih = h - pad.t - pad.b;
+    var vals = pts.map(function (p) { return p.v; });
+    if (bench) vals = vals.concat(bench.map(function (p) { return p.v; }));
+    vals.push(cost);
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    var span = hi - lo || hi * 0.02 || 1;
+    lo -= span * 0.16; hi += span * 0.16;
+    var X = function (i) { return pad.l + (i / (pts.length - 1)) * iw; };
+    var Y = function (v) { return pad.t + (1 - (v - lo) / (hi - lo)) * ih; };
+    var linePath = function (arr) {
+      return arr.map(function (p, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(p.v).toFixed(1); }).join(" ");
+    };
+
+    var lastV = pts[pts.length - 1].v;
+    var stroke = lastV >= cost ? "#5ee6a1" : "#ff7b7b";
+    var bookLine = linePath(pts);
+    var bookArea = bookLine + " L" + X(pts.length - 1).toFixed(1) + " " + (pad.t + ih) + " L" + X(0).toFixed(1) + " " + (pad.t + ih) + " Z";
+
+    var gap = "";
+    if (bench) {
+      var gapPoly = function (a, b, positive) {
+        if (b - a < 1) return "";
+        var poly = "";
+        for (var i = a; i <= b; i++) poly += (i === a ? "M" : "L") + X(i).toFixed(1) + " " + Y(pts[i].v).toFixed(1) + " ";
+        for (var j = b; j >= a; j--) poly += "L" + X(j).toFixed(1) + " " + Y(bench[j].v).toFixed(1) + " ";
+        return '<path d="' + poly + 'Z" fill="' + (positive ? "rgba(94,230,161,0.13)" : "rgba(255,123,123,0.11)") + '"/>';
+      };
+      var segStart = 0, segSign = pts[0].v >= bench[0].v;
+      for (var i = 1; i < pts.length; i++) {
+        var sign = pts[i].v >= bench[i].v;
+        if (sign !== segSign) {
+          gap += gapPoly(segStart, i, segSign);
+          segStart = i;
+          segSign = sign;
+        }
+      }
+      gap += gapPoly(segStart, pts.length - 1, segSign);
+    }
+
+    var grid = "";
+    for (var g = 0; g <= 3; g++) {
+      var gv = lo + (hi - lo) * (g / 3), gy = Y(gv);
+      grid += '<line x1="' + pad.l + '" y1="' + gy.toFixed(1) + '" x2="' + (w - pad.r) + '" y2="' + gy.toFixed(1) + '" stroke="rgba(255,255,255,0.06)"/>' +
+        '<text x="' + (pad.l - 10) + '" y="' + (gy + 4).toFixed(1) + '" text-anchor="end" class="pf-axis">' + shortUsd(gv) + '</text>' +
+        '<text x="' + (w - pad.r + 8) + '" y="' + (gy + 4).toFixed(1) + '" class="pf-axis ' + (gv >= cost ? "pf-axis-up" : "pf-axis-down") + '">' + signedPct(gv / cost - 1, 1) + '</text>';
+    }
+
+    var xlabels = "";
+    for (var t = 0; t <= 3; t++) {
+      var idx = Math.round((t / 3) * (pts.length - 1));
+      var anchor = t === 0 ? "start" : t === 3 ? "end" : "middle";
+      xlabels += '<text x="' + X(idx).toFixed(1) + '" y="' + (h - 6) + '" text-anchor="' + anchor + '" class="pf-axis">' + tickLabel(pts[idx].t) + '</text>';
+    }
+
+    var costY = Y(cost);
+    var benchLine = bench
+      ? '<path d="' + linePath(bench) + '" fill="none" stroke="rgba(230,198,138,0.8)" stroke-width="1.5" stroke-dasharray="5 5" class="pf-fade"/>'
+      : "";
+    var drawClass = state.animated ? "pf-line" : "pf-line pf-line-draw";
+
+    host.innerHTML = '<svg viewBox="0 0 ' + w + ' ' + h + '" width="100%" height="' + h + '" aria-hidden="true">' +
+      '<defs><linearGradient id="pfFill" x1="0" y1="0" x2="0" y2="1">' +
+      '<stop offset="0%" stop-color="' + stroke + '" stop-opacity="0.24"/>' +
+      '<stop offset="100%" stop-color="' + stroke + '" stop-opacity="0"/></linearGradient></defs>' +
+      grid +
+      '<path d="' + bookArea + '" fill="url(#pfFill)"/>' +
+      gap +
+      '<line x1="' + pad.l + '" y1="' + costY.toFixed(1) + '" x2="' + (w - pad.r) + '" y2="' + costY.toFixed(1) + '" stroke="rgba(255,255,255,0.22)" stroke-dasharray="3 4"/>' +
+      '<text x="' + (w - pad.r - 2) + '" y="' + (costY - 7).toFixed(1) + '" text-anchor="end" class="pf-cost-label">cost ' + shortUsd(cost) + '</text>' +
+      benchLine +
+      '<path d="' + bookLine + '" fill="none" stroke="' + stroke + '" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" class="' + drawClass + '"' + (state.animated ? "" : ' pathLength="1"') + '/>' +
+      '<rect id="pfBand" x="0" y="' + pad.t + '" width="14" height="' + ih + '" fill="rgba(255,255,255,0.05)" opacity="0"/>' +
+      '<line id="pfCross" x1="0" y1="' + pad.t + '" x2="0" y2="' + (pad.t + ih) + '" stroke="rgba(255,255,255,0.22)" stroke-dasharray="2 3" opacity="0"/>' +
+      '<circle id="pfDotB" r="3.5" fill="#e6c68a" stroke="#080d12" stroke-width="1.5" opacity="0"/>' +
+      '<circle id="pfDot" r="4" fill="#fff" opacity="0"/>' +
+      '<circle class="pf-pulse" cx="' + X(pts.length - 1).toFixed(1) + '" cy="' + Y(lastV).toFixed(1) + '" r="4" fill="' + stroke + '"/>' +
+      '<circle cx="' + X(pts.length - 1).toFixed(1) + '" cy="' + Y(lastV).toFixed(1) + '" r="3.5" fill="' + stroke + '"/>' +
+      xlabels +
+      '<rect id="pfHit" x="' + pad.l + '" y="' + pad.t + '" width="' + iw + '" height="' + ih + '" fill="transparent"/>' +
+      '</svg>';
+
+    state.animated = true;
+    $("chartCaption").textContent = d.meta ? "From Friday's close to now, against the " + d.meta.name : "From Friday's close to now";
+
+    var band = $("pfBand"), cross = $("pfCross"), dot = $("pfDot"), dotB = $("pfDotB"), hit = $("pfHit");
+    var scrub = function (i) {
+      i = Math.max(0, Math.min(pts.length - 1, i));
+      var p = pts[i];
+      band.setAttribute("x", Math.max(pad.l - 7, X(i) - 7).toFixed(1));
+      band.setAttribute("opacity", "1");
+      cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("opacity", "1");
+      dot.setAttribute("cx", X(i)); dot.setAttribute("cy", Y(p.v)); dot.setAttribute("opacity", "1");
+      if (bench) { dotB.setAttribute("cx", X(i)); dotB.setAttribute("cy", Y(bench[i].v)); dotB.setAttribute("opacity", "1"); }
+      readout(i);
+    };
+    var atX = function (clientX) {
+      var box = host.getBoundingClientRect();
+      return Math.round((clientX - box.left - pad.l) / iw * (pts.length - 1));
+    };
+    hit.addEventListener("pointermove", function (e) { scrub(atX(e.clientX)); });
+    hit.addEventListener("pointerdown", function (e) { scrub(atX(e.clientX)); });
+    hit.addEventListener("pointerleave", function () {
+      band.setAttribute("opacity", "0");
+      cross.setAttribute("opacity", "0");
+      dot.setAttribute("opacity", "0");
+      if (bench) dotB.setAttribute("opacity", "0");
+      readout(pts.length - 1);
+    });
+    readout(pts.length - 1);
+  }
+
+  function shortUsd(v) {
+    if (Math.abs(v) >= 1e6) return "$" + (v / 1e6).toFixed(2) + "M";
+    if (Math.abs(v) >= 1e3) return "$" + (v / 1e3).toFixed(1) + "k";
+    return "$" + v.toFixed(0);
+  }
+  function tickLabel(ts, full) {
+    var d = new Date(ts);
+    if (full) return d.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) + " ET";
+    return d.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" });
+  }
+
+  /* ---------- data ---------- */
+
+  function loadMarket() {
+    var syms = BOOK.map(function (b) { return b.t; }).concat(INDICES.map(function (i) { return i.t; }));
+    var q = syms.map(function (s) { return encodeURIComponent(s); }).join(",");
+    fetch("/api/market?symbols=" + q, { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function (d) {
+        if (!d.quotes) throw new Error("bad payload");
+        d.quotes.forEach(function (x) { state.quotes[x.symbol] = x; });
+        state.asOf = d.asOf;
+        state.offline = false;
+        draw();
+      })
+      .catch(function () {
+        if (!Object.keys(state.quotes).length) {
+          Object.keys(FALLBACK).forEach(function (s) { state.quotes[s] = { price: FALLBACK[s], prevClose: null }; });
+          state.asOf = Math.floor(PURCHASE / 1000);
+          state.offline = true;
+        }
+        draw();
+      });
+  }
+
+  function loadHistory(key, range, interval) {
+    var syms = BOOK.map(function (b) { return b.t; }).concat(INDICES.map(function (i) { return i.t; }));
+    var q = syms.map(function (s) { return encodeURIComponent(s); }).join(",");
+    return fetch("/api/history?symbols=" + q + "&range=" + range + "&interval=" + interval)
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function (d) {
+        if (!d.series) throw new Error("bad payload");
+        state[key] = d.series;
+        draw();
+      })
+      .catch(function () { /* keep what is on screen */ });
+  }
+
+  function draw() {
+    renderKPIs();
+    renderIndices();
+    renderChart();
+    renderDonut();
+    renderRisk();
+    renderTable();
+    renderContrib();
+  }
+
+  var rt;
+  var reflow = function () { clearTimeout(rt); rt = setTimeout(renderChart, 120); };
+  window.addEventListener("resize", reflow);
+  window.addEventListener("orientationchange", reflow);
+  if (window.ResizeObserver) {
+    new ResizeObserver(reflow).observe($("chart"));
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".pf-pill"), function (btn) {
+    btn.addEventListener("click", function () {
+      state.bench = btn.getAttribute("data-bench");
+      Array.prototype.forEach.call(document.querySelectorAll(".pf-pill"), function (b) {
+        b.classList.toggle("is-on", b === btn);
+      });
+      draw();
+    });
+  });
+
+  loadMarket();
+  loadHistory("intraday", "5d", "5m");
+  loadHistory("daily", "6mo", "1d");
+  setInterval(loadMarket, 30000);
+  setInterval(function () { loadHistory("intraday", "5d", "5m"); }, 300000);
+
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".pf-tab"));
+  if (!tabs.length) return;
+  function select(id) {
+    tabs.forEach(function (t) {
+      var on = t.id === id;
+      t.classList.toggle("is-on", on);
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute("aria-controls"));
+      if (panel) panel.hidden = !on;
+    });
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () { select(tab.id); });
+    tab.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      e.preventDefault();
+      var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+      next.focus();
+      select(next.id);
+    });
+  });
+})();
+</script>
+</body>
+</html>

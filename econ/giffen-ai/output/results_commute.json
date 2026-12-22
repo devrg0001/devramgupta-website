@@ -1,0 +1,178 @@
+{
+  "status": "theory_verified_empirical_giffen_not_verified",
+  "parameters": {
+    "P": 2.0,
+    "M": 65.0,
+    "F": 40.0,
+    "gamma": 0.2,
+    "A": 1.0
+  },
+  "demand": [
+    {
+      "bus_fare": 0.8,
+      "P": 2.0,
+      "M": 65.0,
+      "F": 40.0,
+      "gamma": 0.2,
+      "A": 1.0,
+      "bus_trips": 17.5,
+      "premium_trips": 22.5,
+      "other_consumption": 6.0,
+      "total_trips": 40.0,
+      "evidence_status": "hypothetical_global_optimum"
+    },
+    {
+      "bus_fare": 1.0,
+      "P": 2.0,
+      "M": 65.0,
+      "F": 40.0,
+      "gamma": 0.2,
+      "A": 1.0,
+      "bus_trips": 20.0,
+      "premium_trips": 20.0,
+      "other_consumption": 5.0,
+      "total_trips": 40.0,
+      "evidence_status": "hypothetical_global_optimum"
+    },
+    {
+      "bus_fare": 1.1,
+      "P": 2.0,
+      "M": 65.0,
+      "F": 40.0,
+      "gamma": 0.2,
+      "A": 1.0,
+      "bus_trips": 21.666666666666664,
+      "premium_trips": 18.333333333333336,
+      "other_consumption": 4.5,
+      "total_trips": 40.0,
+      "evidence_status": "hypothetical_global_optimum"
+    },
+    {
+      "bus_fare": 1.2,
+      "P": 2.0,
+      "M": 65.0,
+      "F": 40.0,
+      "gamma": 0.2,
+      "A": 1.0,
+      "bus_trips": 23.75,
+      "premium_trips": 16.25,
+      "other_consumption": 4.0,
+      "total_trips": 40.0,
+      "evidence_status": "hypothetical_global_optimum"
+    },
+    {
+      "bus_fare": 1.4,
+      "P": 2.0,
+      "M": 65.0,
+      "F": 40.0,
+      "gamma": 0.2,
+      "A": 1.0,
+      "bus_trips": 30.0,
+      "premium_trips": 9.999999999999998,
+      "other_consumption": 3.0000000000000036,
+      "total_trips": 40.0,
+      "evidence_status": "hypothetical_global_optimum"
+    },
+    {
+      "bus_fare": 1.5,
+      "P": 2.0,
+      "M": 65.0,
+      "F": 40.0,
+      "gamma": 0.2,
+      "A": 1.0,
+      "bus_trips": 35.0,
+      "premium_trips": 5.0,
+      "other_consumption": 2.5,
+      "total_trips": 40.0,
+      "evidence_status": "hypothetical_global_optimum"
+    },
+    {
+      "bus_fare": 1.6,
+      "P": 2.0,
+      "M": 65.0,
+      "F": 40.0,
+      "gamma": 0.2,
+      "A": 1.0,
+      "bus_trips": 39.625,
+      "premium_trips": 0.0,
+      "other_consumption": 1.5999999999999943,
+      "total_trips": 39.625,
+      "evidence_status": "hypothetical_global_optimum"
+    }
+  ],
+  "sensitivity": [
+    {
+      "premium_bus_fare_ratio": 2,
+      "inverse_gamma_over_bus_quantity": 0,
+      "bus_quantity_pct": 25.0
+    },
+    {
+      "premium_bus_fare_ratio": 2,
+      "inverse_gamma_over_bus_quantity": 0.4,
+      "bus_quantity_pct": 15.0
+    },
+    {
+      "premium_bus_fare_ratio": 2,
+      "inverse_gamma_over_bus_quantity": 0.8,
+      "bus_quantity_pct": 4.999999999999999
+    },
+    {
+      "premium_bus_fare_ratio": 3,
+      "inverse_gamma_over_bus_quantity": 0,
+      "bus_quantity_pct": 11.11111111111111
+    },
+    {
+      "premium_bus_fare_ratio": 3,
+      "inverse_gamma_over_bus_quantity": 0.4,
+      "bus_quantity_pct": 6.666666666666666
+    },
+    {
+      "premium_bus_fare_ratio": 3,
+      "inverse_gamma_over_bus_quantity": 0.8,
+      "bus_quantity_pct": 2.222222222222222
+    },
+    {
+      "premium_bus_fare_ratio": 5,
+      "inverse_gamma_over_bus_quantity": 0,
+      "bus_quantity_pct": 5.2631578947368425
+    },
+    {
+      "premium_bus_fare_ratio": 5,
+      "inverse_gamma_over_bus_quantity": 0.4,
+      "bus_quantity_pct": 3.1578947368421053
+    },
+    {
+      "premium_bus_fare_ratio": 5,
+      "inverse_gamma_over_bus_quantity": 0.8,
+      "bus_quantity_pct": 1.0526315789473684
+    }
+  ],
+  "sensitivity_status": "interior_formula_only_not_city_calibration",
+  "baseline": {
+    "bus_fare": 1.0,
+    "P": 2.0,
+    "M": 65.0,
+    "F": 40.0,
+    "gamma": 0.2,
+    "A": 1.0,
+    "bus_trips": 20.0,
+    "premium_trips": 20.0,
+    "other_consumption": 5.0,
+    "total_trips": 40.0,
+    "evidence_status": "hypothetical_global_optimum"
+  },
+  "fare_rise": {
+    "bus_fare": 1.2,
+    "P": 2.0,
+    "M": 65.0,
+    "F": 40.0,
+    "gamma": 0.2,
+    "A": 1.0,
+    "bus_trips": 23.75,
+    "premium_trips": 16.25,
+    "other_consumption": 4.0,
+    "total_trips": 40.0,
+    "evidence_status": "hypothetical_global_optimum"
+  },
+  "bus_quantity_pct": 18.75
+}

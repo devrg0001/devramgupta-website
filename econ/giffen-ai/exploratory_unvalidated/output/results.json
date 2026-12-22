@@ -1,0 +1,318 @@
+{
+ "price_p10": 0.0982,
+ "price_median": 0.6419999999999999,
+ "price_p90": 4.0,
+ "tier_shares": {
+  "basic": {
+   "token_share": 0.655767107873385,
+   "spend_share": 0.2215653180668556,
+   "models": 222
+  },
+  "mid": {
+   "token_share": 0.18910115152367846,
+   "spend_share": 0.3837234573354455,
+   "models": 95
+  },
+  "premium": {
+   "token_share": 0.027236278838139647,
+   "spend_share": 0.2766895530194001,
+   "models": 26
+  },
+  "unpriced": {
+   "token_share": 0.12789546176479688,
+   "spend_share": 0.11802167157829892,
+   "models": 222
+  }
+ },
+ "tier_shares_priced_only": {
+  "basic": {
+   "token_share": 0.7519363552452094,
+   "spend_share": 0.25121401618035943
+  },
+  "mid": {
+   "token_share": 0.21683312404995034,
+   "spend_share": 0.43507129933920036
+  },
+  "premium": {
+   "token_share": 0.03123052070484024,
+   "spend_share": 0.31371468448044026
+  }
+ },
+ "cross_section": {
+  "all": {
+   "n": 339,
+   "beta": -0.8402915716314706,
+   "se": 0.13767331757603418,
+   "p": 1.037588784595024e-09,
+   "ci_low": -1.1101263157126429,
+   "ci_high": -0.5704568275502984
+  },
+  "basic": {
+   "n": 218,
+   "beta": -0.7792427142483522,
+   "se": 0.2214693506604375,
+   "p": 0.0004339731077965439,
+   "ci_low": -1.2133146652222817,
+   "ci_high": -0.3451707632744227
+  },
+  "mid": {
+   "n": 95,
+   "beta": 1.478380123946982,
+   "se": 0.9778817614276687,
+   "p": 0.13057994124278952,
+   "ci_low": -0.43823290958983807,
+   "ci_high": 3.3949931574838024
+  },
+  "premium": {
+   "n": 26,
+   "beta": -2.2936569989904716,
+   "se": 0.5904260989573862,
+   "p": 0.00010243580277827027,
+   "ci_low": -3.4508708884794306,
+   "ci_high": -1.1364431095015126
+  }
+ },
+ "event_study_did": {
+  "coef_log_points": -0.2952335026823363,
+  "se_hc3": 0.23270253460522752,
+  "p_hc3": 0.2045422606630709,
+  "se_cluster_model": 0.3347259501527518,
+  "p_cluster_model": 0.37776838268284496,
+  "pct_effect": -25.56422423611927,
+  "n": 44,
+  "n_treated_models": 2,
+  "controls": [
+   "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
+   "tencent/hy3-20260706",
+   "xiaomi/mimo-v2.5-20260422"
+  ]
+ },
+ "event_study_raw": {
+  "pre_weekly_tokens_all_pre": 8608017928377.857,
+  "post_weekly_tokens": 17003219275953.75,
+  "pct_change_vs_all_pre": 97.52769356926665,
+  "pct_change_vs_dual_variant_pre": 10.708792129489964,
+  "price_change_pct_input": 214.3,
+  "price_change_pct_blended": 266.6666666666667,
+  "delta_ln_p": 1.2992829841302609,
+  "predicted_pct_if_cross_section_elasticity": -63.66747350126152,
+  "cross_section_basic_elasticity": -0.7792427142483522,
+  "event_date": "2026-08-16"
+ },
+ "price_mover_models": [
+  "deepseek/deepseek-v4-flash-20260423",
+  "deepseek/deepseek-v4-flash-20260731",
+  "deepseek/deepseek-v4-pro-20260423",
+  "openai/gpt-5.6-luna-20260709"
+ ],
+ "within_elasticity": {
+  "n_models": 4,
+  "n_obs": 58,
+  "spec_all_movers": {
+   "beta": -0.3630373670995899,
+   "se": 0.07439763794867085,
+   "p": 1.0625302865690178e-06,
+   "ci_low": -0.5088540580138352,
+   "ci_high": -0.21722067618534463,
+   "n": 58,
+   "n_models": 4,
+   "r2": 0.9413673003629626
+  },
+  "spec_aug_events": {
+   "beta": -0.46347393921817837,
+   "se": 0.08580189155350365,
+   "p": 6.602145797163336e-08,
+   "ci_low": -0.631642556468457,
+   "ci_high": -0.2953053219678997,
+   "n": 33,
+   "n_models": 4,
+   "r2": 0.8713049874450918
+  },
+  "spec_basic_tier": {
+   "beta": -0.28441197914068717,
+   "se": 0.15217067186860056,
+   "p": 0.06161824914174021,
+   "ci_low": -0.5826610155064067,
+   "ci_high": 0.013837057225032312,
+   "n": 52,
+   "n_models": 4,
+   "r2": 0.9563601374537412
+  },
+  "spec_basic_aug": {
+   "beta": -0.49241732179455155,
+   "se": 0.055954469030183855,
+   "p": 1.3642464249827611e-18,
+   "ci_low": -0.6020860658677738,
+   "ci_high": -0.38274857772132936,
+   "n": 30,
+   "n_models": 4,
+   "r2": 0.8853736752088359
+  },
+  "beta": -0.3630373670995899,
+  "se": 0.07439763794867085,
+  "p": 1.0625302865690178e-06,
+  "ci_low": -0.5088540580138352,
+  "ci_high": -0.21722067618534463,
+  "r2": 0.9413673003629626
+ },
+ "substitution_vendor_v2": {
+  "n": 22,
+  "beta": 1.0969397292442211,
+  "se": 0.7071934312300789,
+  "p": 0.12087365611356467,
+  "note": "regression of logit(cheap-model token share) on log(price ratio expensive/cheap) across vendors"
+ },
+ "segment_macro_tier_shares": {
+  "agent": {
+   "basic": 0.4188030379305555,
+   "mid": 1.0200437000216864,
+   "premium": 1.390688616094931,
+   "unpriced": 0.03162332622770013
+  },
+  "code": {
+   "basic": 0.727252976401104,
+   "mid": 2.298458189237635,
+   "premium": 2.86659165253616,
+   "unpriced": 0.11533127254437948
+  },
+  "data": {
+   "basic": 0.1885820396349906,
+   "mid": 0.29886614344883417,
+   "premium": 0.32448730391689895,
+   "unpriced": 0.10999034090553714
+  },
+  "general": {
+   "basic": 0.8490000765569299,
+   "mid": 2.6273197245185824,
+   "premium": 2.6269077372123655,
+   "unpriced": 0.6918477566271263
+  }
+ },
+ "segment_tier_shares": {
+  "basic": 0.09098492210514918,
+  "mid": 0.21533406059402546,
+  "premium": 0.2669879744355687,
+  "unpriced": 0.05581133507674958
+ },
+ "price_events_in_window": {
+  "total": 91,
+  "upward": 54,
+  "upward_examples": [
+   {
+    "date": "2025-12-02",
+    "provider": "huggingface_novita",
+    "model": "MiniMaxAI/MiniMax-M2",
+    "old_input": 0.24,
+    "new_input": 0.3,
+    "pct": 25.0
+   },
+   {
+    "date": "2025-12-02",
+    "provider": "huggingface_novita",
+    "model": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "old_input": 0.232,
+    "new_input": 0.29,
+    "pct": 24.999999999999982
+   },
+   {
+    "date": "2025-12-16",
+    "provider": "huggingface_novita",
+    "model": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "old_input": 0.29,
+    "new_input": 0.3,
+    "pct": 3.448275862068969
+   },
+   {
+    "date": "2025-12-16",
+    "provider": "huggingface_novita",
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "old_input": 0.104,
+    "new_input": 0.108,
+    "pct": 3.84615384615385
+   },
+   {
+    "date": "2026-03-20",
+    "provider": "huggingface_novita",
+    "model": "openai/gpt-oss-20b",
+    "old_input": 0.032,
+    "new_input": 0.04,
+    "pct": 25.0
+   },
+   {
+    "date": "2026-03-20",
+    "provider": "huggingface_novita",
+    "model": "moonshotai/Kimi-K2-Instruct-0905",
+    "old_input": 0.48,
+    "new_input": 0.6,
+    "pct": 25.0
+   },
+   {
+    "date": "2026-03-20",
+    "provider": "huggingface_novita",
+    "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+    "old_input": 0.136,
+    "new_input": 0.27,
+    "pct": 98.52941176470588
+   },
+   {
+    "date": "2026-03-20",
+    "provider": "huggingface_novita",
+    "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+    "old_input": 0.08,
+    "new_input": 0.18,
+    "pct": 125.0
+   },
+   {
+    "date": "2026-03-23",
+    "provider": "huggingface_novita",
+    "model": "deepseek-ai/DeepSeek-V3.1",
+    "old_input": 0.216,
+    "new_input": 0.27,
+    "pct": 25.00000000000001
+   },
+   {
+    "date": "2026-03-23",
+    "provider": "huggingface_novita",
+    "model": "deepseek-ai/DeepSeek-Prover-V2-671B",
+    "old_input": 0.56,
+    "new_input": 0.7,
+    "pct": 24.99999999999998
+   },
+   {
+    "date": "2026-03-23",
+    "provider": "huggingface_novita",
+    "model": "deepseek-ai/DeepSeek-R1",
+    "old_input": 0.56,
+    "new_input": 0.7,
+    "pct": 24.99999999999998
+   },
+   {
+    "date": "2026-03-23",
+    "provider": "huggingface_novita",
+    "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+    "old_input": 0.64,
+    "new_input": 0.8,
+    "pct": 25.000000000000004
+   }
+  ]
+ },
+ "tier_timeseries": {
+  "n": 30,
+  "formula": "ln_basic_q ~ ln_basic_p + ln_prem_p + trend",
+  "beta_basic_price": -0.4550944282421625,
+  "se_basic_price": 0.27479514613567896,
+  "p_basic_price": 0.09769701087068973,
+  "beta_premium_price": -0.17127012791698615,
+  "se_premium_price": 0.5004947491058648,
+  "p_premium_price": 0.7321991451552377
+ },
+ "deepseek_realized_price": {
+  "first": 7.74093985098157e-05,
+  "last": 0.0557833681422511,
+  "dates": [
+   "2026-09-20",
+   "2026-10-06"
+  ]
+ },
+ "posted_vs_realized_log_corr": 0.784509990887954
+}

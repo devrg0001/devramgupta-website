@@ -1,0 +1,9 @@
+budget,regime,w_basic,eta_basic,eps_hicks,eps_marshall,giffen,condition_lhs_w_x_abs_eta,condition_rhs_abs_eps_h
+0.8,staple_only,0.713,1.0,0.0,-1.0,False,0.713,0.0
+1.0,staple_only,0.634,1.0,0.0,-1.0,False,0.634,0.0
+1.1,standard,0.598,0.358,-0.465,-0.679,False,0.214,0.465
+1.3,standard,0.534,0.281,-0.537,-0.687,False,0.15,0.537
+1.6,standard,0.454,0.154,-0.629,-0.699,False,0.07,0.629
+1.9,standard,0.388,0.011,-0.709,-0.713,False,0.004,0.709
+2.2,standard,0.332,-0.157,-0.782,-0.73,False,0.052,0.782
+2.7,standard,0.253,-0.517,-0.896,-0.765,False,0.131,0.896

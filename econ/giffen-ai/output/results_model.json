@@ -1,0 +1,57 @@
+{
+  "status": "theoretical_example_not_empirical_verification",
+  "utility": "min(x+y,K)+c*y",
+  "parameters": {
+    "p": 1.0,
+    "P": 5.0,
+    "M": 200.0,
+    "K": 100.0,
+    "c": 0.05
+  },
+  "baseline": {
+    "basic": 75.0,
+    "premium": 25.0,
+    "basic_budget_share": 0.375
+  },
+  "local_elasticities": {
+    "marshall_own_price": 0.25,
+    "budget": -0.6666666666666666,
+    "hicks_own_price": 0.0
+  },
+  "slutsky_residual": 0.0,
+  "price_25pct_change": {
+    "basic": 80.0,
+    "premium": 20.0,
+    "basic_quantity_pct": 6.666666666666665
+  },
+  "user_tutoring_example": {
+    "utility": "min(ai_sessions+human_sessions,50)+0.05*human_sessions",
+    "human_price_assumption": 6.0,
+    "before": {
+      "ai_session_price": 1.0,
+      "human_session_price": 6.0,
+      "budget": 100.0,
+      "practice_target": 50.0,
+      "ai_sessions": 40.0,
+      "human_sessions": 10.0,
+      "ai_spending": 40.0,
+      "human_spending": 60.0,
+      "regime": "giffen_mixture",
+      "evidence_status": "hypothetical_fixed_preference_optimum"
+    },
+    "after": {
+      "ai_session_price": 2.0,
+      "human_session_price": 6.0,
+      "budget": 100.0,
+      "practice_target": 50.0,
+      "ai_sessions": 50.0,
+      "human_sessions": 0.0,
+      "ai_spending": 100.0,
+      "human_spending": 0.0,
+      "regime": "below_target",
+      "evidence_status": "hypothetical_fixed_preference_optimum"
+    },
+    "ai_quantity_pct_change": 25.0,
+    "status": "optimal_in_illustrative_model_not_observed_behavior"
+  }
+}

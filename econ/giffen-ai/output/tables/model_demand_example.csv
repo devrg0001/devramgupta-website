@@ -1,0 +1,7 @@
+basic_price,premium_price,budget,throughput_target,basic_quantity,premium_quantity,expenditure,regime,evidence_status
+1.0,5.0,200.0,100.0,75.0,25.0,200.0,giffen_mixture,illustrative_not_estimated
+1.1,5.0,200.0,100.0,76.92307692307692,23.076923076923073,199.99999999999997,giffen_mixture,illustrative_not_estimated
+1.25,5.0,200.0,100.0,80.0,20.0,200.0,giffen_mixture,illustrative_not_estimated
+1.5,5.0,200.0,100.0,85.71428571428571,14.285714285714286,200.0,giffen_mixture,illustrative_not_estimated
+2.0,5.0,200.0,100.0,100.0,0.0,200.0,below_target,illustrative_not_estimated
+2.5,5.0,200.0,100.0,80.0,0.0,200.0,below_target,illustrative_not_estimated

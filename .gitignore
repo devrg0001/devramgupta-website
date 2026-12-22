@@ -1,0 +1,7 @@
+.DS_Store
+.freebuff/
+.cloud-attachments/
+**/.freebuff/
+**/.venv*/
+*.log
+econ/giffen-ai/data/raw/genai-prices/

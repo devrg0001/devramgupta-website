@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HealthAI · Dev Ram Gupta</title>
+<meta name="description" content="HealthAI: an AI system in use at HCG Hospitals, India, that gives radiologists a first read on chest X-rays. Started in January 2023 after my uncle died of a misdiagnosis; built with mentorship from imaging specialists at Roche; published in the Princeton Journal of Interdisciplinary Research.">
+<meta name="theme-color" content="#04060c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2307080a'/%3E%3Cpath d='M21 8a9 9 0 1 0 0 16 9.5 9.5 0 0 1 0-16z' fill='%234d7cff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="site page-venture">
+<a class="skip" href="#main">Skip to content</a>
+<div class="stars" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="mark" href="index.html">Dev Ram Gupta</a>
+    <nav class="top-nav"><a href="writing.html">Writing</a><a href="ventures.html" aria-current="page">Ventures</a><a href="service.html">Service</a></nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <header class="vp-head">
+      <p class="eyebrow"><a class="vp-crumb" href="ventures.html">Ventures</a> · 01</p>
+      <h1 class="vp-title">HealthAI</h1>
+      <p class="vp-lede">An AI system in clinical use at HCG Hospitals that gives radiologists a first read on chest X-rays.</p>
+      <dl class="vp-meta">
+        <div><dt>Role</dt><dd>Founder</dd></div>
+        <div><dt>Years</dt><dd>2023–now</dd></div>
+        <div><dt>Deployed</dt><dd>HCG Hospitals, India</dd></div>
+        <div><dt>Status</dt><dd>In use · published Dec 2025</dd></div>
+      </dl>
+    </header>
+
+    <figure class="vp-film">
+      <video controls playsinline preload="metadata" poster="assets/healthai-demo-poster.jpg" width="1280" height="720">
+        <source src="assets/healthai-demo.mp4" type="video/mp4">
+        <a href="assets/healthai-demo.mp4">Download the demo (MP4)</a>
+      </video>
+      <figcaption>A demonstration build: the consent and data-handling waiver, an X-ray upload, a result. The live system is closed and runs inside the hospital.</figcaption>
+    </figure>
+
+    <div class="vp-body">
+      <p class="vp-lead">In 2021 my uncle was admitted to a hospital in India with COVID. He was treated for the wrong thing and died. The radiologist reading his scans was carrying far more patients than one person can read carefully, and the mistake went into his file without being caught. I was in eighth grade. I could write software, so I started building.</p>
+
+      <p>HealthAI began in January 2023. The system reads a chest X-ray and returns a finding, with enough of the reasoning visible that a radiologist can check it, agree with it, or overrule it. It is meant to take the first pass off their desk, not to replace the person reading the film.</p>
+
+      <h2>Where it runs</h2>
+
+      <p>It is deployed at HCG Hospitals, one of the largest cancer-care hospital chains in India. The department approved it for clinical use: the system reads the scan and reports what it sees, the radiologist confirms, corrects or discards that, and then signs. It has been in the reading workflow since.</p>
+
+      <p>Imaging specialists at Roche, one of the world&rsquo;s largest healthcare companies, mentored me through the build. They looked at early versions, told me where it would fail inside a real department, and stayed with the project while I worked through the validation, the data handling, and the question of who is accountable for a finding.</p>
+
+      <h2>The demo</h2>
+
+      <p>The live system stays closed. It runs on hospital infrastructure against patients&rsquo; scans, and I cannot open that to anyone. What plays below is a demonstration build I prepared so the department could show the workflow without exposing the production system: the consent and data-handling waiver, an X-ray uploaded, a result returned. None of the images in it belong to a patient.</p>
+
+      <h2>Inside the department</h2>
+
+      <p>None of that can be settled from a dataset, so the work moved into the hospital: the radiology department at HCG, at the console with the radiologists who would use it.</p>
+
+      <p>That is where the questions I could not answer from a desk came from. What happens when the image is under-exposed. What the model does with a chest that is not quite frontal. Whether a registrar on an eleven-hour shift trusts a confidence number or ignores it. A model getting a scan right is easy to watch; the cases where it gets one wrong, and why, are what decide whether it can be deployed at all.</p>
+
+      <div class="vp-pair">
+        <figure>
+          <img src="assets/healthai-hcg-2.webp" width="1200" height="1600" alt="Dev Ram Gupta standing beside a CT scanner in a hospital imaging suite" loading="lazy" decoding="async">
+          <figcaption>The CT suite · HCG Hospitals</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/healthai-hcg-1.webp" width="1200" height="1600" alt="A radiologist reading a chest scan on two monitors with Dev watching" loading="lazy" decoding="async">
+          <figcaption>The console, with the radiologist who would use it</figcaption>
+        </figure>
+      </div>
+
+      <p>What the department taught me is that the model is one component in a workflow, and the workflow has to be right first: consent, where the image is stored, who signs off on the finding, and what happens to the file afterwards. Each of those is a decision a hospital makes, and those decisions are what carried HealthAI from a working model to an approved one.</p>
+
+      <figure class="vp-shot vp-shot-wide">
+        <img src="assets/healthai-hcg-3.webp" width="1200" height="900" alt="The reading room, with the scanner visible through the window and a monitor showing the scan" loading="lazy" decoding="async">
+        <figcaption>The reading room, with the scanner on one side of the glass and the scan on a monitor</figcaption>
+      </figure>
+
+      <p>As the work went on I tested it across other scanners, other departments and images that behave nothing like a clean dataset. That is what I wrote up: the system, and the evidence that it held up, before it was approved for use at HCG.</p>
+
+      <div class="vp-pair">
+        <figure>
+          <img src="assets/healthai-demo-phone-1.webp" width="1200" height="1600" alt="Dev Ram Gupta showing the HealthAI app on a phone to a colleague in the department office" loading="lazy" decoding="async">
+          <figcaption>The app on a handset, walked through in the department office</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/healthai-demo-phone-2.webp" width="1200" height="1600" alt="Dev Ram Gupta and a colleague looking at the HealthAI app on a phone" loading="lazy" decoding="async">
+          <figcaption>A second walk-through, with the clinic team</figcaption>
+        </figure>
+      </div>
+
+      <h2>The paper</h2>
+
+      <p>The case study, <em>Advancing Health Equity through AI-Powered Medical Imaging: A Case Study of HealthAI and the Challenges of Accessibility and Bias</em>, was published in the <em>Princeton Journal of Interdisciplinary Research</em>, Volume 1, Issue 2, December 2025.</p>
+
+      <p>It reviews the literature on diagnostic accuracy, implementation, the digital divide, and bias in training data, then reads HealthAI against the World Health Organization&rsquo;s health-equity frameworks. I used it to test the model against the standard the field sets for itself, and to give the deployment at HCG something to stand on beyond my own testing.</p>
+
+      <figure class="vp-shot">
+        <img src="assets/healthai-hcg-4.webp" width="1200" height="900" alt="Over the shoulder of a radiologist at a workstation reviewing an image series while Dev watches" loading="lazy" decoding="async">
+        <figcaption>Checking the model&rsquo;s output against the scan</figcaption>
+      </figure>
+
+      <p>Version two is in progress: fewer clicks between image and finding, and a record of every read that a department can audit.</p>
+
+      <h2>What the ministry wrote</h2>
+
+      <p>In July 2026 the central government passed the recognition to the Government of NCT of Delhi to confer. The Minister of Social Welfare wrote to me, thanking me for the diagnostic work and congratulating me on what HealthAI had done for communities beyond the reach of conventional medical infrastructure.</p>
+
+      <blockquote class="vp-quote">
+        <p>&ldquo;It gives me great pleasure to place on record my sincere appreciation for the exemplary contributions of Shri Dev R. Gupta towards the social and economic upliftment of underserved and rural communities across India.&rdquo;</p>
+        <cite>Ravinder Indraj Singh · Minister of Social Welfare, SC/ST Welfare, Cooperative and Election · Government of NCT of Delhi</cite>
+      </blockquote>
+
+      <figure class="vp-letter" id="letter">
+        <img src="assets/letter-of-appreciation.webp" width="1414" height="1846" alt="Letter of Appreciation from the Government of NCT of Delhi, addressed to Dev R. Gupta, dated 13 July 2026" loading="lazy" decoding="async">
+        <figcaption>Letter of Appreciation · No. MISW/13896 · 13 July 2026 · <a href="Letter-of-Appreciation.pdf">Full letter, PDF</a></figcaption>
+      </figure>
+
+      <div class="vp-actions">
+        <a href="healthai.html">The paper, in full</a>
+        <a href="https://www.princeton-press.com/pjir/articles/ai-medical-imaging-health-equity-accessibility-bias">Read it at Princeton Press ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap vp-foot">
+    <a class="vp-next" href="venture-comparoo.html">
+      <span class="vp-next-label">Next venture</span>
+      <span class="vp-next-title">Comparoo AI →</span>
+    </a>
+  </div>
+</main>
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+source,elasticity,predicted_pct_change_q
+cross_section_basic,-0.779,-63.7
+twfe_all_movers,-0.363,-37.6
+twfe_basic_tier,-0.284,-30.9
+jensen_miller_rice_subsistence_zone,0.451,79.7
+"OBSERVED (raw, dual-variant pre)",,10.7
+OBSERVED (DiD vs other basic/mid models),,-25.6

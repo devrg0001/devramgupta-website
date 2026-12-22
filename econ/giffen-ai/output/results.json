@@ -1,0 +1,36 @@
+{
+  "verdict": "AI Giffen behavior not verified",
+  "weekly_chart_rows": 530,
+  "weekly_chart_buckets": 53,
+  "rolling_month_rows": 672,
+  "rolling_month_distinct_models": 566,
+  "deepseek_descriptive": {
+    "pre_weeks": [
+      "2026-08-03",
+      "2026-08-10"
+    ],
+    "post_weeks": [
+      "2026-08-17",
+      "2026-08-24",
+      "2026-08-31"
+    ],
+    "pre_mean_tokens": 15358508523935.5,
+    "post_mean_tokens": 17364088191956.334,
+    "pct_change": 13.058427287358242,
+    "evidence_status": "uncontrolled_aggregate_association_not_price_effect"
+  },
+  "limitations": [
+    "No organization-level budgets or quantities",
+    "Concurrent model upgrades and launches",
+    "Provider list-price change is not verified OpenRouter transaction-price change",
+    "Weekly top-model selection; absence is not zero",
+    "Rolling leaderboard dates are not daily observations",
+    "Input/output mix, cache, peak pricing and routing confound scalar prices"
+  ],
+  "withdrawn": [
+    "Earlier daily-panel regressions",
+    "Earlier TWFE/DiD causal interpretations",
+    "Earlier nonregular AIDS simulation",
+    "Cross-sectional slopes labeled elasticities"
+  ]
+}

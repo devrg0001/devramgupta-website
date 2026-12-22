@@ -1,0 +1,7 @@
+ai_session_price,human_session_price,budget,practice_target,ai_sessions,human_sessions,ai_spending,human_spending,regime,evidence_status
+1.0,6.0,100.0,50.0,40.0,10.0,40.0,60.0,giffen_mixture,hypothetical_fixed_preference_optimum
+1.25,6.0,100.0,50.0,42.10526315789474,7.894736842105263,52.631578947368425,47.368421052631575,giffen_mixture,hypothetical_fixed_preference_optimum
+1.5,6.0,100.0,50.0,44.44444444444444,5.555555555555555,66.66666666666666,33.33333333333333,giffen_mixture,hypothetical_fixed_preference_optimum
+1.75,6.0,100.0,50.0,47.05882352941177,2.9411764705882355,82.3529411764706,17.647058823529413,giffen_mixture,hypothetical_fixed_preference_optimum
+2.0,6.0,100.0,50.0,50.0,0.0,100.0,0.0,below_target,hypothetical_fixed_preference_optimum
+2.5,6.0,100.0,50.0,40.0,0.0,100.0,0.0,below_target,hypothetical_fixed_preference_optimum

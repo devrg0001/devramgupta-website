@@ -1,0 +1,4 @@
+view,model,label_date,tokens,interpretation
+day,deepseek/deepseek-v4.1-flash-20260910,2026-10-06 00:00:00,5107537657195,rolling_view_total_not_daily_observation
+week,deepseek/deepseek-v4.1-flash-20260910,2026-10-06 00:00:00,29575737542111,rolling_view_total_not_daily_observation
+month,deepseek/deepseek-v4.1-flash-20260910,2026-10-06 00:00:00,77457355475229,rolling_view_total_not_daily_observation

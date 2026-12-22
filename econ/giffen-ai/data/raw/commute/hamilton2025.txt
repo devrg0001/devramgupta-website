@@ -1,0 +1,360 @@
+
+[PDF PAGE 1]
+   
+ 
+ 
+ 
+Volume 45, Issue 1
+ 
+Fantastic Giffen goods and where to find them
+ 
+Ian Hamilton 
+University of Warwick
+Abstract
+Giffen goods regularly feature in undergraduate and graduate level microeconomics courses. Nevertheless, they have
+taken on a somewhat fantastical status - misunderstood curios, whose existence in the real world is disputed.
+Explanations of their limited identification often rest on claimed properties, which have come to be understood as
+necessary for Giffen behavior. Using a dual constraint maximization construct, based on Marshall's original example,
+this paper demonstrates that Giffen goods need not have these claimed properties. Further, it suggests that real-world
+examples may be more common than has been generally thought, where they might be found, but also why
+identification has been limited. The analysis leads to the speculation that wider use of a more intuitive framework in
+the teaching of Giffen goods may have positive effects in areas such as financial regulation.
+I am  grateful to Dr Andrew Harkins, Professor Caroline Elliott, Marvin Barth and Dr Ali Onder for helpful feedback on various drafts of this
+work.
+Citation: Ian Ham ilton, (2025) ''Fantastic Giffen goods and where to find them '', Economics Bulletin, Volum e 45, Issue 1, pages 55-62
+Contact: Ian Ham ilton - ian.ham ilton@warwick.ac.uk.
+Subm itted: February 20, 2025.   Published: March 30, 2025.
+ 
+   
+
+[PDF PAGE 2]
+1 Introduction
+Giﬀen goods are inferior goods where an increase (decrease) in price causes an increase
+(decrease) in the quantity demanded. They are a staple of int ermediate microeconomics
+courses. Typically, they are explained as goods where the in come eﬀect is larger than the
+substitution eﬀect, but frequently they are introduced with out explicit worked examples,
+which can make them diﬃcult for learners to grasp. Often they are presented as theoretical
+economic curiosities that very rarely or never occur in the r eal world.
+Explanations for this lack of real-world examples are often based on claimed properties
+of Giﬀen goods. For example, Varian and Melitz (2024, p.138) st ates “...the income eﬀect
+not only has to be of the “wrong” sign, it has to be large enough to outweigh the “right”
+sign of the substitution eﬀect. This is why Giﬀen goods are so rarely observed in real life:
+they would not only have to be inferior goods, they would have to be very inferior.”; Frank
+(2021, p.95) states: “...it would not only have to be inferio r, but would also have to occupy a
+large share of the consumer’s budget.”; Pindyck and Rubinfe ld (2018, p.122) states “Though
+intriguing, the Giﬀen good is rarely of practical interest b ecause it requires a large negative
+income eﬀect.”
+One readily interpretible framing of Giﬀen behavior is in th e context of a maximization
+of an appropriate simple utility function subject to two lin ear constraints (Creedy, 1990;
+Gilley and Karels, 1991). In this construct, one of these con straints is a maximum, such
+that the positively weighted sum of the number of goods is les s than or equal to some value;
+typically this is a budget constraint. The other constraint i s a minimum constraint, such
+that the positively weighted sum of the number of goods is gre ater than or equal to some
+value.
+In Section 2, building on Marshall’s eponymous explanation of Giﬀen goods, we provide
+examples that demonstrate that the income eﬀect can be arbitra rily small, that the Giﬀen
+good can constitute an arbitrarily small percentage of the c onsumer’s budget and that it can
+be arbitrarily closely substitutable. Further, we claim th at the dual constraint maximization
+construct better enables the identiﬁcation of situations li kely to lead to Giﬀen behavior in
+the real world. To demonstrate this, sketches of three novel real-world examples are given in
+Section 3. Section 4 leans on what goes before to address the qu estion of why more real-world
+examples of Giﬀen behavior have not been identiﬁed by econom ists. Section 5 provides some
+concluding remarks.
+2 Dual-constraint maximization
+2.1 Canonical example
+Giﬀen goods were ﬁrst presented in the third (1895) edition o f Alfred Marshall’s Principles
+of Economics (Creedy, 1990). It states (Marshall, 2013, p.109-110):
+“...as Sir R. Giﬀen has pointed out, a rise in the price of bread makes so large
+a drain on the resources of the poorer labouring families and r aises so much
+the marginal utility of money to them, that they are forced to curtail their
+consumption of meat and the more expensive farinaceous foods : and, bread being
+
+[PDF PAGE 3]
+still the cheapest food which they can get and will take, they consume more, and
+not less of it.”
+Implicit in this explanation is that there is some constraint , presumably caloric intake or
+similar, that means the families do not simply reduce their in take of bread. Thus, we may
+understand this set-up as one where a family seeks to maximze their utility (gastronomic
+satisfaction), subject to a maximum budget constraint and a mi nimum calorie constraint.
+To make this more concrete, suppose we consider that a loaf of bread and a piece of meat
+have these properties:
+Price Calories Utility
+Bread $1 200 25
+Meat $1 100 35
+Now suppose we have a budget of $6, and a minimum caloric intake requirement of 900.
+We maximize utility by buying as many pieces of meat as our calo ric intake will allow. The
+optimal solution is to buy three pieces of meat and three loav es of bread. Note that if our
+budget increased to $9, then the family would maximize utility by buying nine piec es of
+meat and no loaves of bread, so the loaf of bread is an inferior g ood. With the budget at $6,
+if the cost of bread rises to $1.25, then the optimal solution is to buy four loaves of bread
+and one piece of meat. Thus, the bread is a Giﬀen good.
+It is instructive to examine the example from the convention al perspective of substitution
+and income eﬀects. In order to be able to aﬀord the same number of pieces of bread and
+meat given the price rise, we would require a budget of $6.75. With the price of a loaf of
+bread set at $1.25 and a budget of $6.75, it can be seen that the optimal solution remains as
+three loaves of bread and three pieces of meat. Thus, the subst itution eﬀect is zero, and the
+income eﬀect is one. This zero substitution eﬀect is a result o f the minimum constraint; if
+there is any of the inferior good being consumed, then an incre ase in price of the inferior good
+and a commensurate increase in budget will require that the sa me amount of the two types
+of goods be consumed in order to satisfy the minimum constrain t. It seems not unreasonable
+that a student may interpret the “very inferior” of Varian an d Melitz (2024) as synonymous
+with the “large negative income eﬀect” referred to by Pindyc k and Rubinfeld (2018). Since
+the substitution eﬀect in this set-up is zero, the income eﬀe ct may be arbitrarily small and
+still induce Giﬀen behavior. Textbooks rarely seem to consi der the possibility of a zero
+substitution eﬀect when discussing Giﬀen goods, despite it be ing a feature of the canonical
+example.
+Examples of dual constraint maximization Giﬀen behavior ar e relatively easy to devise.
+Gilley and Karels (1991) provides an analysis of such exampl es, including the boundary
+constraints under which they will exist. Other food-based e xamples include those of Pareto
+(1896); Wicksell (1934) and Dooley (1988). In a letter to Edge worth, dated 22 May 1909,
+Marshall provides an especially lucid example involving Du tch railways and canal boats
+(Creedy, 1990), where the minimum constraint is distance and the maximum constraint is
+budget. Holmgren (2024) provides an example applicable to stu dents, where the maximum
+constraint is time and the minimum constraint is grade ambit ion. This example is perhaps
+noteworthy for having a non-ﬁnancial maximum constraint. Ha agsma (2012) discusses the
+
+[PDF PAGE 4]
+dual constraint conceptualisation and suggests, drawing o n Davies (1994), that the minimum
+constraint should be understood as the lowest possible indi ﬀerence curve. While there are
+theoretical examples of Giﬀen goods where the substitution eﬀect is non-zero, it would be
+wrong to view the dual constraint framing as some specialised f orm given its appearance
+in the canonical examples in the literature. As Haagsma (2012) n otes, examples where the
+minimum constraint is subjective, such as caloric intake re quirements or grade ambition, are
+of a diﬀerent nature to objective ones, such as distance in Ma rshall’s travel example. In our
+next example, the constraints are objective.
+2.2 Dice game
+Here we take an example in the form of a game. Suits (2014) famou sly described games as
+“the voluntary attempt to overcome unnecessary obstacles.” If we understand obstacles to be
+constraints, then games become a potentially natural sourc e of Giﬀen goods. As we will see,
+this example is especially useful in oﬀering extensions tha t can aid further understanding.
+In each round of this game you can choose to play either Type 1 or Type 2. In Type 1,
+you roll a fair six-sided die and score whatever it shows. In T ype 2, you roll two six-sided
+dice and score the worst of the two. You pay $1 to play each round whether you choose to
+play Type 1 or Type 2. However, there is a second constraint tha t you must roll a minimum
+number of dice during your gaming session (i.e. if you choose to play Type 1, then you
+achieve one roll; if you play Type 2, then you achieve two roll s). The object of the game is
+to maximize your score.
+The expected score from playing Type 1 is 3.5, and of playing T ype 2 is 91/36. Let B be
+our budget, R the rolls target and S the score, with x1 and x2 the number of rounds that
+we play Type 1 and Type 2 respectively, then we are seeking to m aximze the score S, where
+E[S] = 3 .5x1 + 91
+36 x2,
+subject to the dual constraints,
+x1 + x2 ≤ B and x1 + 2x2 ≥ R.
+As in the previous example, we can note that Type 2 is an inferio r good.
+Suppose we have a budget B = $10 and a minimum rolls requirement R = 15. We
+maximize our score per $ by playing Type 1, and so we are incentivized to play as much of
+this as possible. However, given the constraint that we must a chieve 15 rolls then we must
+have some proportion of Type 2. It is easy to see that the soluti on is ﬁve of Type 1 and ﬁve
+of Type 2. If the cost of Type 2 increases to $1.20, then the solution is now that we play
+one Type 1 game and seven Type 2 games i.e. consumption of Type 2 has increased due to
+the increase in its price and it is therefore Giﬀen.
+With the price of Type 2 reset to $1, suppose now that we have a budget B = $100 and
+a minimum rolls requirement R = 101. It is clear that the solution is 99 Type 1 and one
+Type 2. If the price of Type 2 rises to $1.01, then the optimal solution will become 97 Type
+1 and two Type 2. The example works for any k where budget B = $ k and R = k + 1.
+The optimal solution is to select k − 1 of Type 1 and one of Type 2 when they each cost
+
+[PDF PAGE 5]
+$1, but if the price of Type 2 increases by a cent, then the minim um rolls constraint cannot
+be met within the budget and the quantity of Type 2 must increa se. Since we can select k
+to be arbitrarily large, the Giﬀen good will constitute an arb itrarily small percentage of the
+buyer’s income. This repudiates the claim made by Frank (202 1) that the inferior good must
+constitute a large proportion of the consumer’s budget. Heijm an and von Mouche (2012)
+reports that Doi et al. (2009) were ﬁrst to propose a utility f unction with this feature, but
+the utility function used in that work lacks the accessibili ty of this example.
+Generalising the example further, deﬁne the game such that i n Type 1 and Type 2 games
+the contestant can choose to roll k and k + 1 dice respectively and receives the minimum
+score in each case. The expected value for the minimum when ro lling k dice is
+E(min) =
+6∑
+n=1
+( 7 − n
+6
+) k
+.
+As k increases, the diﬀerence between this expectation for k and k + 1 becomes arbitrarily
+small. For a budget B = $ x and a minimum roll constraint of R = kx + 1, the optimal
+solution will be to select x of Type 1 and one of Type 2. If the cost of Type 2 goes up by
+any amount, however small, then the new optimal solution wil l require more than one of
+Type 2, making it Giﬀen. Given that the diﬀerence in utility ca n be made arbitrarily small
+by increasing k and the price diﬀerence may be arbitrarily small also, then, in this example,
+Type 1 and Type 2 are arbitrarily closely substitutable, ref uting assertions that there needs
+to be a lack of a close substitutable good for there to be Giﬀen behavior.
+3 Real-world examples
+We have already discussed in Section 1 some readily conceivab le real-world examples, in-
+volving food, transport and student behavior. Here we aim to s how that by identifying
+situations where there is a natural maximisation subject to multiple constraints, we can
+identify plausible scenarios where Giﬀen behavior may be ob served.
+3.1 Call center
+Business operations naturally have a maximization in the form of proﬁts, and frequently
+have maximum constraints in the form of staﬃng, time or budge ts on the one hand and
+minimum targets aimed at ensuring that longer term beneﬁts are not sacriﬁced for short-
+term revenue goals on the other. The example here is based on a call center. Suppose a
+call center operative makes two types of call, a sales call an d a follow-up call. The purpose
+of the follow-up call is to collect feedback on the customer e xperience. The operative can
+make a small commission on any sales they make on the sales cal l. The commission amount
+is equivalent to signiﬁcantly less than their hourly wage but is considered by operatives as
+better than nothing. There is no direct reward to the operati ve for making the follow-up
+calls. The operative is required to make at least 18 calls dur ing a four hour shift. A sales call
+is expected to take 20 minutes; a follow-up call is expected t o take 10 minutes. The operative
+seeks to maximize their commission while staying employed b y meeting the minimum call
+
+[PDF PAGE 6]
+requirement. They achieve this by doing twelve follow-up ca lls and six sales calls. Central
+oﬃce then decide that they are not getting enough informatio n from the follow-up calls and
+choose to add some extra parts to the script, making them 12 mi nutes long. The operative
+now ﬁnds they have to do 15 follow-up calls and only three sales calls. The follow-up call is
+thus a Giﬀen good with respect to time.
+3.2 NFL players
+Sport is another environment conducive to the creation of Gi ﬀen behavior scenarios. There
+are natural maximizations in the shape of score or talent max imization, and constraints in
+the form of rules. The example here stems from the desire of a te am to assemble the best
+possible roster. In the NFL, there is a salary cap, providing a li mit to the total amount a
+team can pay in wages and acting as a maximum constraint. The p laying squad is limited
+to 53 players. While this is not a minimum constraint, the norm to ﬁll rosters is so strong
+it acts as an equality constraint, and so can play the role of th e minimum constraint. There
+are also minimum wage conditions. In order to keep within the salary cap, teams will have
+a mix of minimum wage players and others. The minimum wage pla yers are inferior goods.
+If the salary cap were suddenly lifted without the minimum wage rising, then we would
+expect fewer minimum wage players to be employed across the le ague. There is a natural
+experiment here as the minimum wage rises on an annual basis i ndependent of the salary
+cap. As the minimum wage rises, if the salary cap rises at a slow er rate, we would expect
+more of the salary cap to be used by minimum wage players, crea ting an income eﬀect that
+can force teams to employ more minimum wage players. In practi ce, the various salary cap
+exemptions and machinations and the way that teams ﬂex the ca p between years would likely
+make this example very hard to evidence, but intuitively it s eems plausible that minimum
+wage NFL players are Giﬀen goods.
+3.3 Financial regulation
+Financial organizations seek to maximize ﬁnancial returns o n their investments. Regulators
+seek to ensure the organizations are able to meet future obligat ions by placing limits on
+them. For organizations like banks and pension funds, these limits are often in the form
+of risk limits, such that they may not carry more than a certai n amount of risk. These
+can act as a maximum constraint. Simultaneously there is a natu ral instantaneous budget
+equality constraint i.e. that any alternative portfolio mu st have the same value as the
+current portfolio, ignoring transaction costs. This can pe rform the same role as the minimum
+constraint in the dual constraint setup. An inferior good wit h respect to risk would be an
+asset where if risk limits are eased, fewer units of the asset would be held in the portfolio. If
+the inferior good, with respect to risk, becomes riskier, a p ortfolio manager may be forced
+to buy more of the asset in order to maximize returns while sta ying within their risk budget.
+On a market-wide level, one might argue that this is what was o bserved in the downgrade
+of US government debt by the credit rating agency S&P on August 6t h 2011. Despite
+the downgrade, US treasuries actually rose in price, indicat ing greater demand. This is
+highly speculative given the backdrop of the Euro debt crisi s and the implications for the
+perception of risk on other assets caused by the downgrade; t he mechanism may have been
+
+[PDF PAGE 7]
+more interconnected than in the other examples discussed her e. But it seems not outlandish
+to claim that the initiating event was the downgrade and the c onsequent increase in the
+marginal perception of risk of US treasuries within a constra ined risk environment. This
+ultimately led to an increase in the demand for US treasuries, and so meets the criteria of a
+Giﬀen good.
+4 Limited identiﬁcation
+The elaboration presented here naturally leads to the quest ion as to why more real-world
+examples of Giﬀen behavior have not appeared in the literatu re. The properties claimed by
+Varian and Melitz (2024), Frank (2021) and Pindyck and Rubinf eld (2018) are not required
+for Giﬀen behavior, so their infrequency is not a suﬃcient exp lanation for the paucity of
+examples. There would certainly seem to be motivation for ﬁn ding examples. Stigler (1987)
+claimed that if an economist were to evidence a Giﬀen good “he w ould be assured of im-
+mortality, professionally speaking, and rapid promotion w hile still alive.” In a similar vein,
+Steven Levitt described Robert Jensen as the ‘Indiana Jones of Economics’ largely for his
+discovery of a real-world example of a Giﬀen good (Levitt, 20 08).
+A central contention of this paper is that dual constraint ma ximization is a more intuitive
+framework for the understanding of Giﬀen goods. By extensio n, as we sought to demonstrate
+in the last section, it is easier to identify scenarios of app ropriate utility functions subject
+to simultaneous maximum and minimum constraints than of upwa rd-sloping demand curves
+directly. Thus, we suggest that one reason that more example s have not appeared in the
+literature is that economists have not been trained to ident ify situations that are most likely
+to lead to them. Relatedly, the Call Center and US Treasury exa mples both had Giﬀen
+behavior in dimensions other than ﬁnancial price; time cost and risk respectively. Textbook
+examples tend to focus solely on ﬁnancial price. However, the issue is likely not solely
+with the propensity to identify relevant situations, and th e examples of the last section may
+suggest other reasons.
+As we observed in the NFL player and US Treasury examples, the data in real-world en-
+vironments may be challenging, with multiple goods, evolve d complexities to the constraints,
+and multiple actors. First, the noise in such a system makes it more diﬃcult to evidence
+causal relationships. Indeed, in practice, it may be the cas e that at least some of the claimed
+properties would be required for the eﬀects to be large enough to be statistically evidence-
+able. Second, the constraints may not be totally inelastic. As F rank (2021) goes on to say
+in the quote from Section 1, “Otherwise, an increase in its pr ice will not create a signiﬁcant
+reduction in real purchasing power.” A consumer may be able t o ﬂex their budget or hunger
+levels by small amounts to accommodate price changes. Third , as Battalio et al. (1991)
+notes, often we only observe data at a market level. So, while a good may be Giﬀen with
+respect to an individual actor, for others it may not even be i nferior, and the eﬀect cannot
+be observed at the market level at which data are available. F ourth, the Giﬀen scenario
+may exist, but without the increase (decrease) in price of the inferior good, it could not
+be demonstrated. Typically in markets, price and demand cha nges are strongly connected,
+making the evidencing of causal eﬀects diﬃcult. It is notabl e that the ‘real-world’ example
+of Giﬀen behavior to have received most widespread acceptan ce, Jensen and Miller (2007),
+
+[PDF PAGE 8]
+was not observed as occurring naturally in the world, but was induced by voucher-toting
+economists.
+Fifth, while it is relatively easy to conceive of situations le ading to Giﬀen behavior,
+examples such as the call center are likely to exist for only a short period of time. If the
+set-up produces suﬃciently obvious Giﬀen eﬀects to be detect able, businesses are likely to
+react to change the situation. In the call center example, th is might consist of increasing
+the budget constraint or replacing the total-call with a spe ciﬁc follow-up call requirement.
+Similarly, in the sports environment, norms and rules are ge nerally an equilibria developed
+over time between the stakeholders — participants, spectat ors and administrators. They too
+are likely to react negatively to these sort of situations, s o that were they to be suﬃciently
+obvious and impactful, they likely would have been addresse d in the derived rules and norms
+we observe now. So, in both these cases, it seems highly plausi ble that Giﬀen-inducing
+constructs may be created, but that they would be addressed ra pidly were they to come close
+to being evidenceable. In this telling, it is the Giﬀen good’ s paradoxical nature itself that
+reduces its frequency, through being deliberately selecte d out. The ﬁnal example of ﬁnancial
+market regulation may oﬀer more hope for detection in this re gard. Here, there is more
+of an antagonism between those who experience the perverse i ncentives — the investment
+organizations — and those who induce them — the regulators, s uch that concerns expressed
+by the investment organizations may be interpreted as attem pts to water down regulation,
+and thus the conditions may persist for longer.
+5 Concluding remarks
+The examples presented here provide a more intuitive unders tanding of the mechanism be-
+hind the appearance of Giﬀen goods and can help to clarify the ir properties. Centring dual
+constraint maximization in the explanation of Giﬀen behavi or is likely to provide a construct
+more readily identiﬁable in the real world than an upward-sl oping demand curve, helping
+more real-world examples to appear in future literature. As w ell as the traditional food-
+based examples in both human and animal societies, business environments with multiple
+targets acting as constraints, and sports and games scenario s may all provide the sort of
+dual constraint maximization situations leading to Giﬀen b ehavior.
+Thus, we would suggest that better wider understanding of Gi ﬀen goods is not solely
+of academic interest. In the ﬁnancial regulation example, t he investor bought more of the
+inferior good asset in order to stay within their risk budget, p otentially creating a Pareto
+inferior outcome. It is questionable whether this is a desir able situation to have induced. We
+might similarly question the incentives created in the call c enter, even if they were to be, as we
+speculate, limited in duration. Thus, a more widespread abi lity to identify the propensity of
+constraints to create upward-sloping demand curves throug h a better understanding of Giﬀen
+behavior may have wider positive impacts in improving busin ess practices or regulatory
+frameworks.
+
+[PDF PAGE 9]
+References
+Battalio, R. C., Kagel, J. H., and Kogut, C. A. (1991). Experimen tal conﬁrmation of the
+existence of a Giﬀen good. The American Economic Review , 81(4):961–970.
+Creedy, J. (1990). Marshall and Edgeworth. Scottish Journal of Political Economy , 37(1).
+Davies, J. E. (1994). Giﬀen goods, the survival imperative, a nd the Irish potato culture.
+Journal of Political Economy , 102(3):547–565.
+Doi, J., Iwasa, K., and Shimomura, K. (2009). Giﬀen behavior i ndependent of the wealth
+level. Economic Theory, 41:247–267.
+Dooley, P. C. (1988). Porter’s hint and alternative theorie s of the Giﬀen paradox. Australian
+Economic Papers, 27(50):142–144.
+Frank, R. H. (2021). Microeconomics and behavior. McGraw Hill, 10th edition.
+Gilley, O. W. and Karels, G. V. (1991). In search of Giﬀen behavi or. Economic Inquiry ,
+29(1):182–189.
+Haagsma, R. (2012). Notes on some theories of Giﬀen behaviour. In New insights into the
+theory of Giﬀen goods , pages 5–19. Springer.
+Heijman, W. and von Mouche, P. (2012). Introduction. In New insights into the theory of
+Giﬀen goods , pages 1–4. Springer.
+Holmgren, M. (2024). A brief history of Giﬀen behavior and an a pplicable student example.
+Applied Economics Teaching Resources (AETR) , 6(1).
+Jensen, R. T. and Miller, N. H. (2007). Giﬀen behavior: theory an d evidence.
+Levitt, S. D. (2008). The Indiana Jones of Economics, Part I . https://freakonomics.
+com/2008/05/the-indiana-jones-of-economics-part-i/ , accessed April 18, 2025.
+Marshall, A. (2013). Principles of economics . Palgrave Macmillan.
+Pareto, V. (1896). Cours d’´ economie politique. Rouge, Lausanne.
+Pindyck, R. S. and Rubinfeld, D. L. (2018). Microeconomics. Pearson Education, 9th edition.
+Stigler, G. J. (1987). The theory of price . The Macmillan Company: New York, 4th edition.
+Suits, B. (2014). The grasshopper: games, life and utopia . Broadview Press.
+Varian, H. and Melitz, M. J. (2024). Intermediate microeconomics: a modern approach. WW
+Norton & Company, 10th edition.
+Wicksell, K. (1934). Lectures on political economy . Routledge, London.

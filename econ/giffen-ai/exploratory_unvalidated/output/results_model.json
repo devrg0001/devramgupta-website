@@ -1,0 +1,117 @@
+{
+ "threshold_table": [
+  {
+   "w_b": 0.1,
+   "eta_req_abs_eps_h_0.1": 1.0,
+   "eta_req_abs_eps_h_0.2": 2.0,
+   "eta_req_abs_eps_h_0.4": 4.0,
+   "eta_req_abs_eps_h_0.8": 8.0
+  },
+  {
+   "w_b": 0.2,
+   "eta_req_abs_eps_h_0.1": 0.5,
+   "eta_req_abs_eps_h_0.2": 1.0,
+   "eta_req_abs_eps_h_0.4": 2.0,
+   "eta_req_abs_eps_h_0.8": 4.0
+  },
+  {
+   "w_b": 0.3,
+   "eta_req_abs_eps_h_0.1": 0.33,
+   "eta_req_abs_eps_h_0.2": 0.67,
+   "eta_req_abs_eps_h_0.4": 1.33,
+   "eta_req_abs_eps_h_0.8": 2.67
+  },
+  {
+   "w_b": 0.4,
+   "eta_req_abs_eps_h_0.1": 0.25,
+   "eta_req_abs_eps_h_0.2": 0.5,
+   "eta_req_abs_eps_h_0.4": 1.0,
+   "eta_req_abs_eps_h_0.8": 2.0
+  },
+  {
+   "w_b": 0.5,
+   "eta_req_abs_eps_h_0.1": 0.2,
+   "eta_req_abs_eps_h_0.2": 0.4,
+   "eta_req_abs_eps_h_0.4": 0.8,
+   "eta_req_abs_eps_h_0.8": 1.6
+  },
+  {
+   "w_b": 0.6,
+   "eta_req_abs_eps_h_0.1": 0.17,
+   "eta_req_abs_eps_h_0.2": 0.33,
+   "eta_req_abs_eps_h_0.4": 0.67,
+   "eta_req_abs_eps_h_0.8": 1.33
+  },
+  {
+   "w_b": 0.75,
+   "eta_req_abs_eps_h_0.1": 0.13,
+   "eta_req_abs_eps_h_0.2": 0.27,
+   "eta_req_abs_eps_h_0.4": 0.53,
+   "eta_req_abs_eps_h_0.8": 1.07
+  },
+  {
+   "w_b": 0.9,
+   "eta_req_abs_eps_h_0.1": 0.11,
+   "eta_req_abs_eps_h_0.2": 0.22,
+   "eta_req_abs_eps_h_0.4": 0.44,
+   "eta_req_abs_eps_h_0.8": 0.89
+  }
+ ],
+ "aids_reference_at_M2": {
+  "regime": "standard",
+  "shares": {
+   "basic": 0.36827804056415325,
+   "premium": 0.15738164390326245,
+   "outside": 0.4743403155325843
+  },
+  "eps_marshall_basic": -0.7184117886216823,
+  "eta_basic": -0.042209005595178456,
+  "eps_hicks_basic": -0.733956438496436
+ },
+ "deepseek_price_move": {
+  "blend_old": 0.168,
+  "blend_new": 0.616,
+  "dln_p": 1.2992829841302609,
+  "pct_change": 266.6666666666667,
+  "predictions": [
+   {
+    "source": "cross_section_basic",
+    "elasticity": -0.779,
+    "predicted_pct_change_q": -63.7
+   },
+   {
+    "source": "twfe_all_movers",
+    "elasticity": -0.363,
+    "predicted_pct_change_q": -37.6
+   },
+   {
+    "source": "twfe_basic_tier",
+    "elasticity": -0.284,
+    "predicted_pct_change_q": -30.9
+   },
+   {
+    "source": "jensen_miller_rice_subsistence_zone",
+    "elasticity": 0.451,
+    "predicted_pct_change_q": 79.7
+   },
+   {
+    "source": "OBSERVED (raw, dual-variant pre)",
+    "elasticity": "",
+    "predicted_pct_change_q": 10.7
+   },
+   {
+    "source": "OBSERVED (DiD vs other basic/mid models)",
+    "elasticity": "",
+    "predicted_pct_change_q": -25.6
+   }
+  ]
+ },
+ "jensen_miller_benchmark": {
+  "design": "randomized staple price subsidies (0.10/0.20/0.30 yuan per jin vs mean rice price 1.2 yuan), 1,300 households, Hunan (rice) + Gansu (wheat), 5 months, 3 survey waves",
+  "rice_elasticity_full_sample": 0.224,
+  "rice_elasticity_subsistence_zone_ISCS_le_0.80": 0.451,
+  "rice_elasticity_subsistence_zone_se": 0.17,
+  "rice_elasticity_too_poor_ISCS_gt_0.80": -0.61,
+  "interpretation": "1% rice price rise -> 0.45% rice quantity rise for poor-but-not-too-poor households"
+ }
+}

@@ -1,0 +1,54 @@
+model,blend,tier,price_input,price_output,price_source,context,name
+anthropic/claude-4-sonnet-20250522,5.4,premium,3.0,15.0,genai,,
+anthropic/claude-4.5-opus-20251124,9.0,premium,5.0,25.0,genai,,
+anthropic/claude-4.7-opus-20260416,9.0,premium,5.0,25.0,genai,,
+anthropic/claude-4.8-opus-20260528,9.0,premium,5.0,25.0,genai,,
+anthropic/claude-opus-5-20260723,9.0,premium,5.0,25.0,aicost,1000000,Anthropic: Claude Opus 5
+anthropic/claude-opus-5.5-20260921,7.2,premium,4.0,20.0,event,1000000,Anthropic: Claude Opus 5.5
+deepseek/deepseek-chat-v3-0324,0.21800000000000003,basic,0.135,0.55,genai,163840,DeepSeek: DeepSeek V3 0324
+deepseek/deepseek-v3.2-20251201,0.308,basic,0.28,0.42,catalog,163840,DeepSeek: DeepSeek V3.2
+deepseek/deepseek-v4-flash-20260423,0.616,basic,0.44,1.32,event,1048576,DeepSeek: DeepSeek V4 Flash 0423
+deepseek/deepseek-v4-flash-20260731,0.616,basic,0.44,1.32,event,1048576,DeepSeek: DeepSeek V4 Flash 0423
+deepseek/deepseek-v4-pro-20260423,1.848,mid,1.32,3.96,event,1048576,DeepSeek: DeepSeek V4 Pro 0423
+deepseek/deepseek-v4.1-flash-20260910,0.48,basic,0.3,1.2,catalog,1048576,DeepSeek: DeepSeek V4.1 Flash
+google/gemini-2.0-flash-001,0.16,basic,0.1,0.4,genai,,
+google/gemini-2.5-flash,0.74,basic,0.3,2.5,genai,1048576,Google: Gemini 2.5 Flash
+google/gemini-2.5-flash-lite,0.16,basic,0.1,0.4,genai,1048576,Google: Gemini 2.5 Flash Lite
+google/gemini-2.5-pro,3.0,mid,1.25,10.0,genai,1048576,Google: Gemini 2.5 Pro
+google/gemini-3-flash-preview-20251217,1.0,basic,0.5,3.0,genai,1048576,Google: Gemini 3 Flash Preview
+google/gemini-3.6-flash-20260721,2.7,mid,1.5,7.5,aicost,1048576,Google: Gemini 3.6 Flash
+google/gemini-3.7-flash-20260813,1.35,mid,0.75,3.75,catalog,1048576,Google: Gemini 3.7 Flash
+minimax/minimax-m2,0.48,basic,0.3,1.2,catalog,204800,MiniMax: MiniMax M2
+minimax/minimax-m2.1,0.48,basic,0.3,1.2,catalog,204800,MiniMax: MiniMax M2.1
+minimax/minimax-m2.5-20260211,0.43200000000000005,basic,0.27,1.08,catalog,204800,MiniMax: MiniMax M2.5
+minimax/minimax-m2.7-20260318,0.33599999999999997,basic,0.21,0.84,catalog,204800,MiniMax: MiniMax M2.7
+minimax/minimax-m2:free,0.48,basic,0.3,1.2,catalog,204800,MiniMax: MiniMax M2
+minimax/minimax-m3-20260531,0.48,basic,0.3,1.2,catalog,1048576,MiniMax: MiniMax M3
+minimax/minimax-m3-20260531:free,0.48,basic,0.3,1.2,catalog,1048576,MiniMax: MiniMax M3
+moonshotai/kimi-k2.5-0127,0.8099999999999999,basic,0.44999999999999996,2.25,catalog,262144,MoonshotAI: Kimi K2.5
+moonshotai/kimi-k2.6-20260420,0.8619999999999999,basic,0.46499999999999997,2.4499999999999997,catalog,262144,MoonshotAI: Kimi K2.6
+nvidia/nemotron-3-super-120b-a12b-20230311:free,0.154,basic,0.08,0.44999999999999996,catalog,262144,NVIDIA: Nemotron 3 Super
+nvidia/nemotron-3-ultra-550b-a55b-20260604:free,0.8400000000000001,basic,0.5,2.2,catalog,262144,NVIDIA: Nemotron 3 Ultra
+openai/gpt-5.6-luna-20260709,0.4,basic,0.2,1.2,aicost,1050000,OpenAI: GPT-5.6 Luna
+openai/gpt-6-luna-20260922,0.18,basic,0.1,0.5,aicost,1050000,OpenAI: GPT-6 Luna
+openai/gpt-oss-120b,0.06359999999999999,basic,0.037,0.16999999999999998,catalog,131072,OpenAI: gpt-oss-120b
+openai/gpt-oss-20b,0.0324,basic,0.018,0.09,catalog,131072,OpenAI: gpt-oss-20b
+qwen/qwen3-coder-30b-a3b-instruct,0.11200000000000002,basic,0.07,0.28,catalog,262144,Qwen: Qwen3 Coder 30B A3B Instruct
+qwen/qwen3.6-plus-04-02:free,0.65,basic,0.325,1.95,catalog,1000000,Qwen: Qwen3.6 Plus
+qwen/qwen3.6-plus-preview:free,0.65,basic,0.325,1.95,catalog,1000000,Qwen: Qwen3.6 Plus
+stepfun/step-3.5-flash,0.13999999999999999,basic,0.09999999999999999,0.3,catalog,262144,StepFun: Step 3.5 Flash
+stepfun/step-3.5-flash:free,0.13999999999999999,basic,0.09999999999999999,0.3,catalog,262144,StepFun: Step 3.5 Flash
+stepfun/step-3.7-flash-20260528,0.38999999999999996,basic,0.19999999999999998,1.15,catalog,262144,StepFun: Step 3.7 Flash
+tencent/hy3-20260706,0.132,basic,0.0825,0.33,catalog,262144,Tencent: Hy3
+tencent/hy3-20260706:free,0.132,basic,0.0825,0.33,catalog,262144,Tencent: Hy3
+tencent/hy3-preview-20260421,0.26399999999999996,basic,0.18,0.6,catalog,262144,Tencent: Hy3 preview
+tencent/hy3-preview-20260421:free,0.26399999999999996,basic,0.18,0.6,catalog,262144,Tencent: Hy3 preview
+tencent/hy4-preview-20260827,1.05066,mid,0.7505999999999999,2.2509,catalog,1048576,Tencent: Hy4 preview
+xiaomi/mimo-v2.5-20260422,0.168,basic,0.14,0.28,catalog,1050000,Xiaomi: MiMo-V2.5
+xiaomi/mimo-v2.5-pro-20260422,0.522,basic,0.435,0.87,catalog,1050000,Xiaomi: MiMo-V2.5-Pro
+xiaomi/mimo-v2.6-flash-20260921,0.168,basic,0.14,0.28,catalog,1050000,Xiaomi: MiMo-V2.6-Flash
+z-ai/glm-5-20260211,0.8640000000000001,basic,0.6,1.92,catalog,204800,Z.ai: GLM 5
+z-ai/glm-5-turbo-20260315,1.7600000000000002,mid,1.2,4.0,catalog,202752,Z.ai: GLM 5 Turbo
+z-ai/glm-5.2-20260616,1.5768,mid,0.171,7.199999999999999,catalog,1048576,Z.ai: GLM 5.2
+z-ai/glm-5.3-20260816,1.456,mid,0.07,7.0,catalog,1048576,Z.ai: GLM 5.3
+z-ai/glm-5.3-flash-20260826,0.22000000000000003,basic,0.15,0.5,catalog,1048576,Z.ai: GLM 5.3 Flash

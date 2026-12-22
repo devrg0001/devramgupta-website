@@ -1,0 +1,104 @@
+{
+  "status": "proposed_not_verified_theoretical_mechanism",
+  "mechanism": "fixed nominal obligation + eligibility-rationed cheaper liquidity",
+  "formula": {
+    "principal": "(G-L)/(1-f)",
+    "elasticity": "f/(1-f)",
+    "prediction": "positive own-price response, preference-free"
+  },
+  "parameters": {
+    "obligation": 100.0,
+    "cash": 60.0,
+    "capped_cheaper_liquidity": 10.0,
+    "shortfall": 40.0
+  },
+  "prediction_at_real_fees": {
+    "payday_15_per_100": 0.17647058823529413,
+    "payday_23_per_100": 0.2987012987012987
+  },
+  "verification": {
+    "aggregate_observed_range": [
+      -2.9,
+      -0.7
+    ],
+    "reading": "Published aggregate elasticities reject a blanket claim that short-term credit is Giffen; they are measured on the total-volume margin, not on already-rationed borrowers with a fixed obligation, so the intensive-margin prediction in the mechanism remains untested rather than falsified.",
+    "published": [
+      {
+        "source": "Karlan & Zinman, NBER w19106 / ReStud 2019 (Mexico, year 1)",
+        "estimate": -1.1,
+        "units": "loan count vs rate",
+        "design": "randomized rate offers"
+      },
+      {
+        "source": "Karlan & Zinman, NBER w19106 / ReStud 2019 (Mexico, year 3)",
+        "estimate": -2.9,
+        "units": "loan count vs rate",
+        "design": "randomized rate offers"
+      },
+      {
+        "source": "Fekrazad 2020, J. Banking & Finance (US state caps)",
+        "estimate": -0.85,
+        "units": "usage vs rate",
+        "design": "cap variation (range 0.7-1.0 in abs.)"
+      },
+      {
+        "source": "Zhang & Quinn 2025, British Columbia caps ($23->$15)",
+        "estimate": -0.0,
+        "units": "sign of slope",
+        "design": "aggregate OLS, N=8 (slope negative)"
+      },
+      {
+        "source": "Demirer, Fradkin, Tadelis & Peng 2025, NBER w34608 (LLM tokens, parallel market)",
+        "estimate": -1.11,
+        "units": "log tokens vs log price",
+        "design": "provider-model-day panel"
+      }
+    ],
+    "rival_hypothesis": "Carvalho et al. 2024 attribute much of this demand to mistake rather than floor-clearing optimization.",
+    "prior_art": "Poulsen & Rasmussen 2008, EJOR 191(2), find financial Giffen effects under constrained (mortgage/portfolio) choice.",
+    "missing_ingredient": "fee shock applied only to already-rationed borrowers with the obligation held fixed and measured"
+  },
+  "limitations": [
+    "Mechanical/constrained demand, not a preference-driven Giffen good.",
+    "Requires the fee to be financed or deducted from proceeds.",
+    "Requires the cheaper source to be truly capped at L.",
+    "No organization- or household-level fee panel was available to test it."
+  ],
+  "sensitivity": [
+    {
+      "shortfall": 0.0,
+      "capped_liquidity": 10.0,
+      "regional_q_at_f_015": 0.0,
+      "regional_q_at_f_030": 0.0,
+      "elastic_at_f_015": 0.0
+    },
+    {
+      "shortfall": 5.0,
+      "capped_liquidity": 10.0,
+      "regional_q_at_f_015": 0.0,
+      "regional_q_at_f_030": 0.0,
+      "elastic_at_f_015": 0.0
+    },
+    {
+      "shortfall": 10.0,
+      "capped_liquidity": 10.0,
+      "regional_q_at_f_015": 0.0,
+      "regional_q_at_f_030": 0.0,
+      "elastic_at_f_015": 0.0
+    },
+    {
+      "shortfall": 20.0,
+      "capped_liquidity": 10.0,
+      "regional_q_at_f_015": 11.764705882352942,
+      "regional_q_at_f_030": 14.285714285714286,
+      "elastic_at_f_015": 0.17647058823529413
+    },
+    {
+      "shortfall": 40.0,
+      "capped_liquidity": 10.0,
+      "regional_q_at_f_015": 35.294117647058826,
+      "regional_q_at_f_030": 42.85714285714286,
+      "elastic_at_f_015": 0.17647058823529413
+    }
+  ]
+}
